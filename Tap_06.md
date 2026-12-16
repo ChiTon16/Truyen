@@ -35,11 +35,11 @@ Một luồng hàn khí tuyệt đối tỏa ra trong nháy mắt — **đóng b
 
 Tuy nhiên, thiết bị của Vespa dưới lòng đất lại kích hoạt một vụ **sụt lún băng ngầm** ngay bên dưới móng của Cô Nhi Viện và dãy nhà dân! Nếu Serena dùng sức mạnh *Glacies* để đóng băng toàn khu vực như lúc nãy, nhiệt độ đóng băng tuyệt đối sẽ giết chết cả 20 đứa trẻ bên trong ngay lập tức.
 
-Trong lúc đó, ở **con đường đèo cách đó 3 dặm**, Kuro cũng đang bị một mảng tuyết sạt lở và vài con Băng Thú lạc đàn chặn đường — anh né đòn sát sạt, tung cú đá quét đánh gục thú dữ và đấm vỡ tảng băng cứu đoàn lữ hành, rồi lập tức bứt tốc chạy về phía thị trấn để cảnh báo Serena.
+Trong lúc đó, ở **con đường đèo cách đó 3 dặm**, Kuro cũng đang bị một mảng tuyết sạt lở và vài con Băng Thú lạc đàn chặn đường — anh né đòn sát sạt, tung cú đá quét đánh gục thú dữ và đấm vỡ tảng băng cứu đoàn lữ hành, rồi tiếp tục đi bộ về phía thị trấn xem tình hình.
 
-Nhưng khi Kuro vừa chạy tới đỉnh đồi nhìn xuống thị trấn — từ xa, một **vòm băng tinh thể khổng lồ phát ánh sáng xanh biếc** vừa mọc lên bao bọc lấy Cô Nhi Viện, giữ ấm bên trong và nâng đỡ toàn bộ nền móng đang sụt lún. Serena đã buộc phải tra *Glacies* vào **Vỏ Kiếm Cộng Hưởng** để đạt được sự kiểm soát tinh vi đó trước khi Kuro kịp tới nơi.
+Khi Kuro bước lên đỉnh đồi nhìn xuống thị trấn — từ xa, một **vòm băng tinh thể khổng lồ phát ánh sáng xanh biếc** vừa mọc lên bao bọc lấy Cô Nhi Viện, giữ ấm bên trong và nâng đỡ toàn bộ nền móng đang sụt lún. Serena đã buộc phải tra *Glacies* vào **Vỏ Kiếm Cộng Hưởng** để đạt được sự kiểm soát tinh vi đó.
 
-Kuro dừng chân trên đồi tuyết, nhìn vòm băng lấp lánh dưới ánh chiều tà — hiểu rằng mình lại đến muộn một bước.
+Kuro dừng chân trên đồi tuyết, nhìn vòm băng lấp lánh dưới ánh chiều tà — thấy nhẹ lòng vì lũ trẻ bình yên, nhưng cảm giác bất an về chuỗi thảm họa khắp đại lục lại càng rõ rệt hơn.
 
 ---
 
@@ -51,9 +51,9 @@ Cùng đêm đó tại **Thung Lũng Mây Sét**, sấm sét đen kịt giáng x
 **[HÌNH ẢNH — TRỞ LẠI BẮC BĂNG NGUYÊN]**  
 Sáng hôm sau, bão tuyết tan. Kuro đứng nhìn từ xa cảnh Serena đang ôm lũ trẻ mồ côi cười nhẹ nhõm, rồi nhìn xuống **sợi tơ tím mảnh** vừa bám lên thanh *Glacies* của cô.
 
-Anh không tiến lại gần chào hỏi, chỉ lặng lẽ quay lưng bước về phía nam — nơi chỉ còn hai vùng đất cuối cùng trước **Thánh Địa Nhật Quang**.
+Anh không tiến lại gần chào hỏi, chỉ lặng lẽ quay lưng bước về phía nam — mang theo hàng loạt câu hỏi chưa có lời giải trong đầu.
 
 **KURO (nói khẽ giữa gió tuyết):**  
-"Băng và Lôi cũng đã dính bẫy... Thời gian không còn nhiều nữa rồi."
+"Khắp nơi đều bất ổn... Ngay cả người cẩn trọng như ông Garrick cũng nhắc tới những kẻ lạ mặt từ Kinh Đô. Hy vọng chỉ là mình lo xa thôi..."
 
 **[HẾT TẬP 6]**

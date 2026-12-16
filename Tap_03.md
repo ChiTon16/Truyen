@@ -64,7 +64,7 @@ Kuro vẫn ở trên con tàu buôn — hoàn toàn **cách biệt với hòn đ
 
 Nerina cắn chặt môi. Chỉ vì không thể ở 4 nơi cùng lúc, cô buộc phải rút **Vỏ Kiếm Cộng Hưởng**, tra *Aqua* vào!
 
-Từ trên boong tàu buôn ở xa, Kuro ngước nhìn **4 cột nước khổng lồ** ở tận đường chân trời đồng loạt bị đóng băng và triệt tiêu trong ánh sáng xanh lam chói lòa — anh sững người nhận ra mình đã đến muộn một bước nữa rồi.
+Từ trên boong tàu buôn ở xa, Kuro ngước nhìn **4 cột nước khổng lồ** ở tận đường chân trời đồng loạt bị đóng băng và triệt tiêu trong ánh sáng xanh lam chói lòa — thầm cảm phục sức mạnh của Thánh Kiếm Thủy, nhưng trong lòng vẫn dấy lên một nỗi bất an mơ hồ về những thảm họa liên tiếp gần đây.
 
 ---
 
@@ -79,13 +79,13 @@ Buổi tối tại bến cảng. Nerina đi kiểm tra thương tích cho dân l
 **NERINA (mỉm cười dịu dàng):**  
 "Cảm ơn anh vì ban chiều nhé, lữ khách. Anh ra tay nhanh thật đấy — có khi còn nhanh hơn cả hộ vệ của tôi."
 
-**KURO (nhận túi lương khô, ánh mắt lướt nhẹ qua thanh *Aqua* bên hông cô):**  
-"Cô bảo vệ được cả đoàn tàu mới là điều đáng nể. Chỉ là... thứ gắn trên vỏ kiếm của cô mới có gần đây à?"
+**KURO (nhận túi lương khô, gật đầu cảm ơn):**  
+"Cô bảo vệ được cả đoàn tàu mới là điều đáng nể. Mà dạo này vùng biển này hay có động đất ngầm thế này sao?"
 
-**NERINA (khựng lại một chút rồi cười):**  
-"À, là vật phẩm hỗ trợ của Viện Hàn Lâm Kinh Đô gửi tới. Lúc đầu tôi cũng ngại dùng, nhưng bạn tôi ở Rừng Ngàn Năm đã kiểm chứng rồi. Nhờ nó mà hôm nay mọi người mới thoát nạn."
+**NERINA (khẽ thở dài rồi mỉm cười an ủi):**  
+"Không, gần đây tự nhiên biến động rất lạ. May mà Viện Hàn Lâm Kinh Đô vừa gửi tặng một vật phẩm hỗ trợ tầm xa, bạn tôi ở Rừng Ngàn Năm cũng dùng và bảo rất ổn, nhờ vậy hôm nay mọi người mới thoát nạn."
 
-Kuro im lặng gật đầu. Ánh mắt anh tối lại khi nhìn thấy **sợi tơ năng lượng màu tím cực mảnh** đang quấn quanh chuôi kiếm của Nerina — giống hệt thứ anh thấy ở Rừng Ngàn Năm.
+Kuro im lặng gật đầu. Anh chỉ thấy hơi lạ khi nghe đến món đồ của Kinh Đô — một sự nghi ngờ mơ hồ thoáng qua nhưng chưa có bất kỳ bằng chứng nào.
 
 **[HÌNH ẢNH — CẢNH CUỐI]**  
 Từ ban công một tòa tháp cao nhìn xuống cảng, **Vespa** đứng lặng trong bóng tối, tay cầm một quả cầu thủy tinh nhỏ nơi **3 điểm sáng tím** (Lửa, Thảo, Thủy) vừa đồng loạt sáng lên.

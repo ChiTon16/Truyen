@@ -19,7 +19,10 @@
    * *Nhịp dựng:* Quay chậm (Slow-motion) 0.5s lúc bóng dưới đất kéo dài $\rightarrow$ Cắt cảnh nhanh (Impact Frame trắng đen) đúng khoảnh khắc mũi chân chạm mục tiêu $\rightarrow$ Tiếng động trầm gọn (*RẮC / BÙM*), không cần nhạc nền quá ồn để tạo cảm giác áp đảo lạnh lùng.
 2. **Cảnh Kuro xoay tua nhiều Thánh Kiếm (Trận cuối):**
    * *Nhịp dựng:* Camera xoay 360 độ quanh Kuro; mỗi lần chuyển kiếm có hiệu ứng vệt sáng đổi màu nguyên tố liên tục (Xanh băng $\rightarrow$ Đỏ lửa $\rightarrow$ Đen hư vô) giữ nhịp độ dồn dập.
-3. **Cảnh giải cứu thành công:**
+3. **Cảnh Kuro dùng Ảo Ảnh Màn Đêm & Trảm Không Gian:**
+   * *Ảo Ảnh Màn Đêm:* Khoảnh khắc kiếm/đòn đánh của đối thủ chạm vào Kuro, cơ thể anh không chảy máu mà **tan rã thành hàng trăm mảnh màn đêm / sương đen bay lả tả** theo gió (phong cách Itachi tan thành quạ), rồi camera lia nhanh ra góc tối phía sau lưng đối thủ nơi Kuro đang đứng sẵn.
+   * *Trảm Không Gian:* Một đường chém đen tuyền sắc lẹm xé toạc phông nền, để lại vết nứt không gian tối thẫm trước khi khép lại.
+4. **Cảnh giải cứu thành công:**
    * Hiệu ứng vòng sáng tím vỡ tan như thủy tinh; màu mắt nhân vật trở lại bình thường; nhạc nền chuyển từ dồn dập sang giai điệu piano/violin lắng đọng.
 
 ---

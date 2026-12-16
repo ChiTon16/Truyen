@@ -55,9 +55,9 @@ Tuy nhiên, dưới lòng vực sâu, thiết bị của Vespa bất ngờ tạo
 **LYRA (hoảng hốt từ trên cao nhìn xuống):**  
 "Nếu ta dùng sức gió toàn lực của *Zephyr* để đẩy lên, áp lực chém gió sẽ xé nát cả đoàn người thường mất! Phải điều khiển từng luồng khí nâng đỡ siêu nhỏ cùng lúc..."
 
-Trong khi Kuro ở đầu cầu phía bên này vừa tung cú đá vòng cầu hạ gục con Dực Long cuối cùng rơi xuống chỗ cụ bà và chạy hết tốc lực về phía giữa cầu để ngăn Lyra — thì **từ trên không trung cách đó cả trăm mét**, để cứu những người dân sắp rơi xuống đáy vực, Lyra đã không còn thời gian chờ đợi. Cô tra *Zephyr* vào **Vỏ Kiếm Cộng Hưởng**, tạo ra hàng chục luồng gió êm dịu nâng từng người dân lên an toàn.
+Trong khi Kuro ở đầu cầu phía bên này vừa tung cú đá vòng cầu hạ gục con Dực Long cuối cùng rơi xuống chỗ cụ bà và chạy về phía giữa cầu xem tình hình — thì **từ trên không trung cách đó cả trăm mét**, để cứu những người dân sắp rơi xuống đáy vực, Lyra đã không còn thời gian chờ đợi. Cô tra *Zephyr* vào **Vỏ Kiếm Cộng Hưởng**, tạo ra hàng chục luồng gió êm dịu nâng từng người dân lên an toàn.
 
-Kuro dừng bước giữa cầu, nhìn luồng sáng xanh ngọc vừa lóe lên trên trời cao — **lại chậm mất vài giây**.
+Kuro dừng bước giữa cầu, ngước nhìn luồng sáng xanh ngọc vừa lóe lên trên trời cao — trong lòng thoáng nhận ra luồng khí lạ quen thuộc như ở Quần Đảo Bão Tố.
 
 ---
 
@@ -73,9 +73,9 @@ Sau khi đưa mọi người sang bờ bên kia an toàn, Lyra quay lại tìm n
 "Kiếm quấn vải đen... à? Không lẽ nào..."
 
 **[HÌNH ẢNH — CẢNH CUỐI]**  
-Xa xa trên sườn núi, Kuro dừng lại nhìn ánh sáng xanh ngọc vừa tắt dưới thung lũng — kèm theo đó là **đốm sáng tím thứ 4** vừa nhen nhóm trên thanh *Zephyr*.
+Xa xa trên sườn núi, Kuro dừng lại nhìn xuống thung lũng đã yên bình trở lại, đôi mắt khẽ nheo lại đầy suy tư.
 
-**KURO (nắm chặt chuôi thanh *Vô Ảnh* dưới lớp vải quấn):**  
-"Lửa, Thảo, Thủy... và giờ là Phong. Bốn người rồi. Mình phải nhanh hơn nữa... trước khi thứ này lan tới chỗ Aurelius."
+**KURO (lẩm bẩm một mình trong gió):**  
+"Lửa, Thảo, Thủy, rồi lại đến Phong... Tại sao đi đến đâu cũng gặp thiên tai bất thường, và lần nào cũng có cảm giác lạnh lẽo đó? Chuyện gì đang xảy ra với thế giới này vậy..."
 
 **[HẾT TẬP 4]**

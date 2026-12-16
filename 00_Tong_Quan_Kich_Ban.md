@@ -20,7 +20,11 @@ Trong một thế giới nơi 12 Thánh Kiếm nguyên tố phân tán cho nhữ
 * **Tầng Đỉnh Cao — Hộ Vệ Ánh Sáng (Tam Đại Kỵ Sĩ Nhật Quang):** **Rất mạnh**, đẳng cấp tiệm cận Thánh Kiếm Sĩ. Là cửa ải mini-boss thực sự trước khi Kuro gặp Ánh Sáng.
 
 ### 2.3. Bí Mật Sức Mạnh Của Kuro
-* **Bóng Đêm (Vô Ảnh):** Bản chất là *Khoảng Không / Hư Vô* — triệt tiêu và nuốt chửng năng lượng nguyên tố, đặc biệt khắc chế cả ánh sáng chói lòa nhất (**Nhật Thực Toàn Phần**).
+* **Bóng Đêm (Vô Ảnh):** Bản chất là *Khoảng Không / Hư Vô* — gồm 4 năng lực cốt lõi:
+  1. **Ảnh Bộ & Triệt Tiêu:** Di chuyển xuyên bóng râm; nuốt chửng hoặc làm tắt lịm năng lượng nguyên tố của đối thủ và cắt đứt khế ước của Vespa.
+  2. **Ảo Ảnh Màn Đêm (Tan biến như Itachi hóa quạ):** Khi bị đánh trúng hoặc bị vây hãm, Kuro có thể khiến cơ thể **tan vỡ thành màn đêm/tro tối bay tán loạn** (ảo ảnh bóng tối), còn bản thể thật đã xuất hiện ở một góc khuất khác — vừa né đòn chí mạng, vừa đánh lừa giác quan đối thủ.
+  3. **Trảm Không Gian:** Lưỡi kiếm *Vô Ảnh* đủ sắc bén để **chém đứt chính không gian**, tạo vết rách tối đen nuốt gọn đòn đánh từ xa hoặc chém xuyên qua phòng tuyến không gian.
+  4. **Nhật Thực Toàn Phần (Tuyệt kỹ tối thượng):** Tự phóng ra màn đêm nguyên thủy từ bên trong thanh kiếm, nuốt chửng cả ánh sáng chói lòa nhất của *Số 1*.
 * **Kỹ năng sử dụng đa kiếm (Thuần thục & Linh hoạt):** Ai cũng có thể cầm nhiều Thánh Kiếm, nhưng chỉ Kuro đủ trình độ kiếm thuật và sự am hiểu từng nguyên tố để xoay tua, đổi kiếm giữa không trung và kết hợp nguyên tố mượt mà đến mức áp đảo cả **Ánh Sáng (Số 1)** lẫn **Vespa**.
 
 ---

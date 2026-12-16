@@ -89,13 +89,13 @@ Không có tiếng nổ tà ác nào cả. Ngược lại, một luồng ánh s�
 Buổi chiều tà yên bình trở lại. Elowen ngồi bên bàn gỗ, cẩn thận viết một bức thư gửi cho **Kael (Lửa)** và các Thánh Kiếm khác mà cô quen biết, kể lại sự việc Kinh Đô gửi bảo vật hỗ trợ và xác nhận rằng *"nhờ có nó, cả ngôi làng đã được cứu sống mà không hề có dấu hiệu bất thường nào"*.
 
 **[HÌNH ẢNH — CẢNH CUỐI]**  
-Ngoài bìa rừng, Kuro đứng tựa lưng vào gốc cây cổ thụ nhìn vào làng. Khi thấy ánh sáng xanh ngọc lúc chiều, anh đã nhận ra **một gợn sóng màu tím cực mảnh** ẩn sâu dưới lớp ánh sáng tinh khiết đó — giống hệt luồng khí lạnh anh cảm nhận được đêm rời khỏi thị trấn của Kael.
+Ngoài bìa rừng, Kuro đứng tựa lưng vào gốc cây cổ thụ nhìn vào làng. Khi thấy ánh sáng xanh ngọc lúc chiều, anh thoáng cảm thấy **một gợn sóng lạ lùng rất mảnh** lẫn trong gió — hơi giống luồng khí lạnh anh từng cảm nhận đêm rời khỏi thị trấn của Kael.
 
-Kuro ngước nhìn bầu trời hoàng hôn đang chuyển dần sang tím thẫm.
+Kuro ngước nhìn bầu trời hoàng hôn, khẽ nhíu mày suy nghĩ.
 
-**KURO (nói khẽ):**  
-"Không phải ngẫu nhiên... Cả hai vùng đất liên tiếp đều có biến. Kẻ nào đứng sau chuyện này... đang nhắm vào tất cả bọn họ."
+**KURO (lẩm bẩm):**  
+"Cả ở Lò Rèn lẫn Rừng Ngàn Năm... quái thú và thiên tai đều bùng phát dữ dội bất thường. Trùng hợp thôi sao?"
 
-Anh quay người rời khỏi Rừng Ngàn Năm, hướng về phía **Quần Đảo Bão Tố** (vùng đất của Thánh Kiếm Thủy).
+Anh quay người rời khỏi Rừng Ngàn Năm, tiếp tục chuyến du hành về phía **Quần Đảo Bão Tố**.
 
 **[HẾT TẬP 2]**
