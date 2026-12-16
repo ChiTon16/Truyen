@@ -23,10 +23,10 @@ Từ quán trà ven đường, Kuro lặng lẽ quan sát. Một trong **2 Mộc
 
 ---
 
-### CẢNH 2: BẪY ĐỘC CỦA VESPA (04:30 – 09:00)
+### CẢNH 2: DỊCH BÀO TỬ BẤT THƯỜNG (04:30 – 09:00)
 
 **[HÌNH ẢNH]**  
-Chuyển cảnh vào sâu trong khu vực cấm phía Đông Rừng Ngàn Năm. Một bóng người mặc áo choàng tím than (**VESPA**) đứng trước một cái cây cổ thụ khổng lồ đang rỉ nhựa đen. Hắn nhỏ một giọt tinh chất tím sẫm vào rễ cây.
+Chuyển cảnh vào sâu trong khu vực cấm phía Đông Rừng Ngàn Năm. Một cây cổ thụ khổng lồ bỗng dưng nứt toác vỏ, rỉ ra thứ nhựa đen kịt một cách kỳ dị — không rõ nguyên nhân từ đâu.
 
 *XÌ...*
 

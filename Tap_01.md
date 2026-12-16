@@ -124,10 +124,10 @@ Từ trong lò rèn, Kael bước ra, khoanh tay nhìn chiếc hộp bằng ánh
 **KAEL (điềm đạm nhưng dứt khoát):**  
 "Cảm ơn lòng tốt của ngài sứ giả. Nhưng sức mạnh của Ignis là đủ để tôi tự bảo vệ người dân mình rồi. Tôi không dùng đồ không rõ nguồn gốc."
 
-**VESPA (khẽ khựng lại một tích tắc, rồi vẫn giữ nụ cười nhã nhặn, cúi chào):**  
-"Tôi hiểu sự thận trọng của một người bảo hộ. Nhưng khi tai họa dưới lòng đất vượt quá tầm kiểm soát... ngài sẽ cần đến nó. Tôi xin phép để lại lá thư giới thiệu từ Kinh Đô ở trạm gác."
+**VESPA (khẽ thở dài lo lắng, cúi chào lịch thiệp):**  
+"Tôi hiểu sự thận trọng của một người bảo hộ. Nhưng nếu tai họa dưới lòng đất vượt quá tầm kiểm soát... xin ngài hãy cân nhắc. Tôi xin phép để lại lá thư giới thiệu từ Viện Hàn Lâm ở trạm gác."
 
-Vespa quay lưng bước đi trong bóng tối. Khi khuất khỏi tầm mắt của Thiết Vệ, nụ cười giả tạo trên môi hắn tắt ngấm, thay bằng ánh mắt lạnh lẽo đầy toan tính — bởi bầy ma thú hung hãn ban chiều mới chỉ là **màn dạo đầu** do chính hắn âm thầm kích động.
+Vespa quay lưng bước đi trong màn đêm, gương mặt vẫn giữ vẻ điềm đạm của một học giả tận tụy vì thế giới.
 
 **[HÌNH ẢNH — CẢNH CUỐI]**  
 Trên đỉnh đèo gió lộng, Kuro đột nhiên dừng bước. Ánh mắt anh khẽ nheo lại khi cảm nhận được một luồng sóng năng lượng kỳ dị, lạnh lẽo vừa lóe lên từ phía thị trấn rực lửa bên dưới.

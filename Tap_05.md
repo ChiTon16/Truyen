@@ -89,20 +89,20 @@ Kuro nhìn Garrick thật lâu. Trong lòng anh chợt dâng lên một sự nh�
 
 ---
 
-### CẢNH 5: CƠN GIẬN CỦA VESPA (19:00 – 22:00)
+### CẢNH 5: NỖI LO CỦA VIỆN HÀN LÂM (19:00 – 22:00)
 
 **[HÌNH ẢNH]**  
-Tại một căn phòng tối ở Kinh Đô, tên sứ giả quỳ rạp trước mặt **Vespa**, run rẩy báo cáo việc Garrick từ chối thẳng thừng và việc Aion (Thời Gian) cũng không hề mở hộp.
+Tại thư viện Viện Hàn Lâm Kinh Đô, tên sứ giả cúi đầu báo cáo với **Vespa** việc Garrick từ chối thẳng thừng và việc Aion (Thời Gian) cũng không hề mở hộp.
 
-**VESPA (tháo kính một mắt lau nhẹ, ánh mắt sắc lạnh và đầy ám ảnh):**  
-"9 trên 11 thanh là chưa đủ... Tuyệt đối chưa đủ! Muốn mở khóa sức mạnh tối đa của Đại Trận Cộng Hưởng, **bắt buộc phải có đủ cả 12 nguyên tố** — không thể thiếu một thanh nào."
+**VESPA (tháo kính một mắt lau nhẹ, gương mặt lộ rõ vẻ căng thẳng và lo lắng):**  
+"Không ổn rồi... Muốn thiết lập Đại Trận Phòng Thủ bảo vệ thế giới trước làn sóng thảm họa sắp tới, **bắt buộc phải có sự cộng hưởng của đủ cả 12 Thánh Kiếm** — không thể thiếu một thanh nào."
 
-**SỨ GIẢ (run rẩy):**  
-"Nhưng thưa ngài... Nham và Thời Gian quá cứng đầu, còn thanh Bóng Đêm thì đến bóng dáng cũng không tìm thấy..."
+**SỨ GIẢ (bối rối):**  
+"Nhưng thưa ngài... Nham và Thời Gian quá thận trọng, còn thanh Bóng Đêm thì đến tung tích cũng không tìm thấy..."
 
-**VESPA (mỉm cười tàn độc, siết chặt chiếc hộp tím trong tay):**  
-"Không lừa được bọn chúng tự nguyện đeo vỏ kiếm thì ta sẽ dùng cách khác. Chỉ cần 9 thanh kia kích hoạt hỗn loạn toàn cầu, ta sẽ **ép bọn chúng phải giao chiến để bảo vệ dân thường — rồi hút cạn tàn dư nguyên tố của cả 3 thanh kiếm đó bằng vũ lực** ở giai đoạn cuối. Giờ thì... chuẩn bị tiến vào **Thánh Địa Nhật Quang**."
+**VESPA (thở dài, ánh mắt đầy trăn trở):**  
+"Ta hiểu sự cảnh giác của họ. Nếu không thể thuyết phục được ngay, chúng ta chỉ còn cách dồn sức bảo vệ các vùng còn lại và chuẩn bị phương án thu thập dư chấn nguyên tố từ các chiến trường khi họ buộc phải giao chiến thôi. Giờ thì... ta phải đích thân tới **Thánh Địa Nhật Quang**."
 
-Vespa đeo kính lên, nhìn chằm chằm về phía điểm sáng rực rỡ nhất trên bản đồ — **Ánh Sáng (Aurelius)**.
+Vespa đeo kính lên, nhìn về phía điểm sáng rực rỡ nhất trên bản đồ — **Ánh Sáng (Aurelius)**.
 
 **[HẾT TẬP 5]**

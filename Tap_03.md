@@ -88,9 +88,9 @@ Buổi tối tại bến cảng. Nerina đi kiểm tra thương tích cho dân l
 Kuro im lặng gật đầu. Anh chỉ thấy hơi lạ khi nghe đến món đồ của Kinh Đô — một sự nghi ngờ mơ hồ thoáng qua nhưng chưa có bất kỳ bằng chứng nào.
 
 **[HÌNH ẢNH — CẢNH CUỐI]**  
-Từ ban công một tòa tháp cao nhìn xuống cảng, **Vespa** đứng lặng trong bóng tối, tay cầm một quả cầu thủy tinh nhỏ nơi **3 điểm sáng tím** (Lửa, Thảo, Thủy) vừa đồng loạt sáng lên.
+Tại thư viện Viện Hàn Lâm Kinh Đô, **Vespa** đứng bên bàn bản đồ thế giới với gương mặt đầy lo âu. Trên bản đồ, **3 điểm sáng trắng dịu** (Lửa, Thảo, Thủy) vừa sáng lên báo hiệu ba vùng đất đã qua cơn nguy kịch.
 
-**VESPA (nhấp một ngụm rượu vang, mỉm cười lạnh lẽo):**  
-"Ba người... Khi lòng tốt của họ trở thành điểm yếu, không một Thánh Kiếm nào thoát khỏi mạng lưới này."
+**VESPA (thở phào nhẹ nhõm, giọng chân thành):**  
+"Lửa, Thảo, Thủy đều đã ổn định nhờ bảo vật hỗ trợ... Hy vọng những vùng còn lại cũng kịp vượt qua đợt biến động kỳ lạ này."
 
 **[HẾT TẬP 3]**

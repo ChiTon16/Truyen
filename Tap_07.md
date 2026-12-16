@@ -69,13 +69,13 @@ Cô đành tra *Aether* vào **Vỏ Kiếm Cộng Hưởng**, vá lại toàn b�
 
 ---
 
-### CẢNH 5: CHỈ CÒN MỘT ĐIỂM CUỐI CÙNG (20:30 – 22:00)
+### CẢNH 5: NIỀM HY VỌNG CUỐI CÙNG (20:30 – 22:00)
 
 **[HÌNH ẢNH]**  
-Đêm khuya tại căn phòng bí mật ở Kinh Đô. Vespa đứng trước quả cầu thủy tinh, nơi **8 điểm sáng tím** (Lửa, Thảo, Thủy, Phong, Băng, Lôi, Trọng Lực, Không Gian) đã đồng loạt kết nối thành một vòng tròn rực rỡ.
+Đêm khuya tại Viện Hàn Lâm Kinh Đô. Vespa đứng trước bản đồ cộng hưởng, nơi **8 điểm sáng trắng vàng** (Lửa, Thảo, Thủy, Phong, Băng, Lôi, Trọng Lực, Không Gian) đã đồng loạt kết nối thành một vòng tròn bảo hộ rực rỡ.
 
-**VESPA (mỉm cười mãn nguyện):**  
-"Tám thanh... Chỉ còn duy nhất **Ánh Sáng (Aurelius)** nữa thôi. Khi ngôi sao sáng nhất thế giới sụp đổ, không một ai — kể cả Garrick, Aion hay tên lữ khách Bóng Đêm kia — có thể xoay chuyển cục diện được nữa."
+**VESPA (gương mặt rạng rỡ nhẹ nhõm):**  
+"Tám vùng đất đã tạm thời bình yên... Chỉ cần **ngài Aurelius (Ánh Sáng)** đồng ý kích hoạt điểm nút trung tâm nữa thôi, thế giới sẽ có đủ sức chống chọi qua giai đoạn hỗn loạn này."
 
 **[HÌNH ẢNH — CẢNH CUỐI]**  
 Trên con đường lớn lát đá trắng dẫn về **Thánh Địa Nhật Quang**, Kuro kéo mũ áo choàng che nửa khuôn mặt, bước đi dưới ánh trăng. Phía trước mặt anh là tường thành trắng muốt rực rỡ ánh vàng của thành phố phồn vinh nhất thế giới.
