@@ -57,24 +57,39 @@ Anh **không hề chạm tay vào thanh kiếm sau lưng**. Chỉ xoay người,
 
 ---
 
-### CẢNH 3: SỰ XUẤT HIỆN CỦA THÁNH KIẾM LỬA (07:30 – 12:00)
+### CẢNH 3: THÀNH VIÊN ADA HỘI — VALKOR & CUỘC ĐỤNG ĐỘ TRONG HẺM NÚI (07:30 – 12:00)
 
-**[HÌNH ẢNH]**  
-Từ lòng đất dưới chân hai con ma thú còn lại, một **Thủ Lĩnh Ma Thú** khổng lồ trồi lên, gầm rú dữ dội khiến hai Thiết Vệ bị hất văng ra sau, giáp bị nứt.
+**[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
+Đoạn đèo hẹp chỉ rộng chừng năm sải tay. Hai bên là vách đá núi lửa đỏ rực dựng đứng; ngay sau lưng đoàn thương nhân là chiếc xe chở quặng đã lật nghiêng chắn gần nửa lối đi, mặt đất phủ đầy sỏi vụn trơn trượt.
 
-Đúng lúc đó, bầu trời bỗng rực sáng một màu cam đỏ. Một vệt lửa từ trên đỉnh núi lao xuống như sao băng!
+Từ khe nứt bốc khói giữa đèo, một sinh vật cao gần ba mét đứng thẳng bằng hai chân bước ra — **VALKOR (Thành viên số 04 của ADA Hội)**. Thân nó bọc lớp đá dung nham đen kịt, trên vai trái khắc nổi ký hiệu **ADA**, đôi mắt đỏ rực ánh lên sự tỉnh táo đáng sợ. Nó không gầm rú vô nghĩa; nó chỉ liếc qua hai Thiết Vệ đang đứng chắn đầu xe rồi mở miệng bằng giọng khàn như đá nghiền:
 
-*BÙM!*
+"Dọn đường xong rồi. Thánh Kiếm Lửa, ra đây."
 
-**KAEL** (chàng trai cao lớn, tóc đỏ rực, nụ cười rạng rỡ đầy sức sống) đáp xuống giữa chiến trường, tay cầm thanh **Thánh Kiếm Ignis** đang bùng cháy ngùn ngụt.
+Một luồng lửa đen đặc quánh bùng ra từ hàm Valkor, ép hai Thiết Vệ trượt lùi hơn ba mét, giáp sắt nứt toác, mùi thép cháy khét lẹt xộc vào mũi. Ngay khi Valkor nhấc chân định đạp nát chiếc xe quặng, một tiếng *RẦM* giáng xuống giữa khoảng trống cách nó bốn sải tay. Tro bụi nổ tung. **KAEL** đáp đất trong tư thế hạ trọng tâm, thanh *Ignis* đặt ngang trước ngực, ánh lửa cam rực soi rõ hai vách đá hẹp.
 
-**KAEL (vung kiếm nhẹ nhàng, giọng hào sảng):**  
-"Xin lỗi để mọi người đợi lâu! Hai cậu làm tốt lắm, phần còn lại giao cho tôi!"
+"Quái vật biết nói? Ký hiệu ADA trên vai ngươi là cái gì?" — Kael không cười nữa, cổ tay siết chặt chuôi kiếm.
 
-**[HÀNH ĐỘNG]**  
-Kael vung một đường kiếm ngang. Một làn sóng lửa khổng lồ quét qua, thiêu rụi hoàn toàn con Thủ Lĩnh Ma Thú mà không làm cháy sém lấy một chiếc xe hàng nào phía sau — cho thấy khả năng kiểm soát ngọn lửa điêu luyện.
+**[THĂM DÒ & LEO THANG]**  
+Valkor lao tới trước, rút ngắn bốn sải tay chỉ trong hai bước đạp lún sỏi. Loạt cào liên hoàn bằng móng đá rực lửa đen trút xuống như búa tạ. Kael đỡ trọn bốn đòn đầu — tiếng kim loại đập vào đá chói tai vang vọng khắp hẻm đèo, lực chấn truyền dọc sống kiếm khiến hai khớp cổ tay anh tê rần. Đôi bốt da của Kael trượt ngược trên sỏi vụn, gót chân chạm thẳng vào bánh xe quặng phía sau. Hết đường lùi.
 
-Dân chúng và thương nhân reo hò vang dội. Hai Thiết Vệ đứng dậy cúi chào, báo cáo nhanh về con ma thú thứ 3 đã bị "ai đó" đánh ngất. Kael quay sang nhìn thấy Kuro đang đứng lặng lẽ bên lề đường.
+Valkor thấy Kael bị ép sát xe liền hạ thấp vai phải, tung cú húc trực diện hòng nghiền nát cả người lẫn xe.
+
+**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & CÁI GIÁ PHẢI TRẢ]**  
+Kael không đỡ nữa. Anh đột ngột hạ thấp trọng tâm, mũi chân trái xoay sâu vào lớp sỏi làm trụ, vai nghiêng hẳn sang phải để luồn qua nách con quái vật. Cùng khoảnh khắc thân người Valkor sượt qua tạo luồng gió nóng rát mặt, Kael nén toàn bộ sức nóng của *Ignis* vào mũi kiếm — không khí quanh lưỡi kiếm rít lên chói gắt vì giãn nở.
+
+Anh vung ngược một đường chéo từ hông trái lên vai phải.
+
+*XOẸT!*
+
+Lưỡi kiếm đỏ rực xé toạc lớp giáp dung nham ngay giữa lồng ngực Valkor. Tiếng đá nứt vỡ hòa lẫn tiếng gào đứt quãng. Nhưng ngay khoảnh khắc cơ thể đang trượt dài về phía trước vì quán tính, bàn tay trái đầy tro đen của Valkor vẫn kịp vung ngang một cú phản đòn cuối cùng — móng vuốt nó sượt rách lớp da cẳng tay trái của Kael.
+
+Không đau sâu như vết chém thường, mà là một cái nhói buốt lạnh kỳ dị chạy dọc gân tay. Một **Dấu Ấn Kiểm Soát** nhỏ li ti màu tím đen vừa in hằn dưới lớp tro bụi trên cẳng tay Kael rồi lập tức chìm xuống dưới da, biến mất không dấu vết.
+
+Valkor đổ gục xuống cách bánh xe quặng chưa đầy một gang tay, cơ thể tan rã thành đống tro xám nguội ngắt.
+
+**[HẬU QUẢ]**  
+Hẻm đèo đột ngột rơi vào khoảng lặng, chỉ còn tiếng thở dốc nặng nề của Kael và mùi lưu huỳnh nồng nặc. Anh cúi nhìn vết xước nhỏ đang rỉ máu trên cẳng tay, khẽ nhíu mày khi thấy nó hơi tê lạnh, rồi lấy vạt áo buộc tạm lại. Tiếng reo hò của đoàn thương nhân lúc này mới vỡ òa. Hai Thiết Vệ lồm cồm đứng dậy, báo cáo về con ma thú thứ 3 đã bị "chàng lữ khách áo choàng đen" hạ bằng một cú sút.
 
 ---
 
@@ -110,22 +125,22 @@ Kuro gật đầu cảm ơn, đứng dậy khoác áo choàng chuẩn bị rời
 **[HÌNH ẢNH]**  
 Đêm khuya. Kuro đi bộ lên con đường đèo rời khỏi thị trấn Lò Rèn.
 
-Cùng lúc đó, ở cổng thị trấn hướng ngược lại, một cỗ xe ngựa sang trọng dừng lại. Một người đàn ông ăn mặc lịch lãm như học giả hoàng gia, đeo kính một mắt, mỉm cười nhã nhặn bước xuống — đó là **VESPA**. Trên tay hắn nâng một chiếc hộp gỗ chạm khắc tinh xảo, bên trong phát ra ánh sáng tím mờ ảo: **Vỏ Kiếm Cộng Hưởng**.
+Cùng lúc đó, ở cổng thị trấn hướng ngược lại, một cỗ xe ngựa sang trọng dừng lại. Một người đàn ông ăn mặc lịch lãm như học giả hoàng gia, đeo kính một mắt, mỉm cười nhã nhặn bước xuống — đó là **VESPA**. Trên tay hắn nâng một chiếc hộp gỗ chạm khắc tinh xảo đựng **một cây búa rèn bằng thép sao băng cổ đại**.
 
 **THIẾT VỆ GÁC CỔNG (giơ kích chặn lại, cảnh giác):**  
 "Ngài là ai? Đêm khuya rồi, ngài Kael không tiếp khách lạ. Mời quay về cho."
 
-**VESPA (giọng nhẹ nhàng, đầy thuyết phục):**  
-"Tôi là sứ giả nghiên cứu Thánh Kiếm từ Viện Hàn Lâm Kinh Đô. Tôi mang đến một báu vật cổ đại giúp khuếch đại sức mạnh của ngài Kael lên gấp bội..."
+**VESPA (giọng nhẹ nhàng, chân thành):**  
+"Tôi là Vespa từ Viện Hàn Lâm Kinh Đô. Nghe danh ngài Kael thích tự tay rèn nông cụ cho dân làng, tôi mang tới cây búa thép cổ này làm quà tri ân người bảo hộ vùng Lò Rèn..."
 
 **[HÌNH ẢNH]**  
-Từ trong lò rèn, Kael bước ra, khoanh tay nhìn chiếc hộp bằng ánh mắt dè chừng chứ không hề vồ vập.
+Từ trong lò rèn, Kael bước ra, khoanh tay nhìn món quà bằng ánh mắt dè chừng vì chưa từng gặp người này.
 
 **KAEL (điềm đạm nhưng dứt khoát):**  
-"Cảm ơn lòng tốt của ngài sứ giả. Nhưng sức mạnh của Ignis là đủ để tôi tự bảo vệ người dân mình rồi. Tôi không dùng đồ không rõ nguồn gốc."
+"Cảm ơn lòng tốt của ngài học giả. Nhưng cây búa sắt cũ của tôi vẫn dùng tốt lắm. Tôi không quen nhận đồ đắt giá từ người lạ."
 
-**VESPA (khẽ thở dài lo lắng, cúi chào lịch thiệp):**  
-"Tôi hiểu sự thận trọng của một người bảo hộ. Nhưng nếu tai họa dưới lòng đất vượt quá tầm kiểm soát... xin ngài hãy cân nhắc. Tôi xin phép để lại lá thư giới thiệu từ Viện Hàn Lâm ở trạm gác."
+**VESPA (khẽ gật đầu tôn trọng, cúi chào lịch thiệp):**  
+"Tôi hiểu sự thẳng thắn của ngài. Tôi xin phép để lại lá thư chào hỏi ở trạm gác — hy vọng chúng ta sẽ sớm có dịp gặp lại ở Lễ Hội Thủy Triều sắp tới."
 
 Vespa quay lưng bước đi trong màn đêm, gương mặt vẫn giữ vẻ điềm đạm của một học giả tận tụy vì thế giới.
 

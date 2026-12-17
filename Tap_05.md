@@ -1,108 +1,95 @@
 # TẬP 5: Ý CHÍ BẰNG ĐÁ Ở DÃY NÚI THIẾT THẠCH
 
+**Thể loại tập:** Hồi ức nhận kiếm – Cứu hộ hầm mỏ – Sự kiên định từ chối bảo vật  
 **Thời lượng dự kiến:** ~22 phút  
 **Bối cảnh chính:** Dãy Núi Thiết Thạch (lãnh thổ của Thánh Kiếm Nham – Garrick).
 
 ---
 
-### CẢNH 1: PHÁO ĐÀI TRÊN VÁCH ĐÁ (00:00 – 04:30)
+### CẢNH 1: NGHỆ THUẬT KIẾN TẠO ĐÁ (00:00 – 05:00)
 
 **[HÌNH ẢNH]**  
-Dãy Núi Thiết Thạch hùng vĩ, những hầm mỏ khổng lồ khoét sâu vào lòng núi đá xám, nối nhau bằng hệ thống đường ray chở quặng.
+**Dãy Núi Thiết Thạch** sừng sững giữa mây mù. Một trận lở đá nhỏ vừa làm sập đoạn cầu dẫn vào khu dân cư. Thay vì tốn hàng tuần sửa chữa, **GARRICK** (42 tuổi, to lớn như gấu, râu quai nón hiền từ) bước tới, đặt bàn tay to bản xuống đất, bên cạnh là **4 Thạch Vệ** đứng giữ an toàn cho dân chúng.
 
-Kuro mặc áo choàng phủ đầy bụi đá, đi cùng nhóm thợ mỏ bước vào thị trấn khai khoáng. Ngay cổng hầm mỏ số 3, một người đàn ông to lớn như gấu, râu quai nón rậm rạp, mặc giáp đá đồ sộ — **GARRICK** (Thánh Kiếm Nham, 42 tuổi) — đang tự tay khiêng một dầm gỗ nặng giúp nhóm thợ mỏ gia cố cửa hầm.
+**[PHÔ DIỄN KỸ NĂNG ĐỘC ĐÁO — "ĐỊA MẠCH CỘNG HƯỞNG"]**  
+Garrick cắm nhẹ cự kiếm *Terra* xuống đất. Những đường vân cam nóng rực chạy dọc mặt đá như mạch máu sống — **toàn bộ những tảng đá vỡ tự động bay lên, nặn lại mượt mà như đất sét** thành một cây cầu vòm vững chắc có cả lan can chạm khắc tinh xảo chỉ trong 5 giây!
 
-**THỢ MỎ (cười cảm kích):**  
-"Ngài Garrick, việc nặng này cứ để chúng tôi làm, ngài còn phải nghỉ ngơi nữa chứ!"
-
-**GARRICK (cười ồm ồm, vỗ nhẹ vào thanh cự kiếm *Terra* sau lưng):**  
-"Haha, tay chân không vận động là rỉ sét đấy! Hôm nay có động chấn nhẹ ở tầng sâu, mọi người nhớ đội mũ bảo hộ vào."
-
-Bên cạnh Garrick là **4 Thạch Vệ** — những chiến binh vạm vỡ mặc giáp đá, cầm khiên nặng đứng gác cực kỳ nghiêm túc.
+Kuro đi ngang qua, trầm trồ đứng nhìn cách người thợ mỏ già biến sức mạnh hủy diệt của đất đá thành thứ che chở bình dị nhất.
 
 ---
 
-### CẢNH 2: SỨ GIẢ BỊ TỪ CHỐI LẦN NỮA (04:30 – 09:00)
+### CẢNH 2: HỒI ỨC — BA GIỜ TRONG LÒNG ĐẤT (05:00 – 09:30)
 
 **[HÌNH ẢNH]**  
-Tại sảnh đá của pháo đài, một viên chức do Vespa phái tới (không phải Vespa trực tiếp ra mặt) đang cố thuyết phục Garrick nhận chiếc hộp **Vỏ Kiếm Cộng Hưởng**, viện dẫn cả thư của Elowen, Nerina và Lyra.
+Tại quán rượu thợ mỏ, Kuro ngồi uống nước cùng một bác thợ mỏ lớn tuổi đang tự hào kể về quá khứ của Garrick.
 
-Garrick đặt mạnh chiếc cốc sắt xuống bàn đá, tạo ra tiếng *CỐP* nặng nề.
+**[HỒI ỨC (FLASHBACK)]**  
+*12 năm trước.* Garrick chỉ là một tổ trưởng thợ mỏ bình thường. Trong một vụ sập hầm kinh hoàng ở độ sâu 200 mét, 15 công nhân bị mắc kẹt. Để đồng đội chui qua khe hở cuối cùng, Garrick đã **lấy chính đôi vai trần của mình chống đỡ thanh dầm đá nặng hàng tấn suốt gần 3 tiếng đồng hồ**, xương vai nứt vỡ nhưng nhất quyết không gục xuống.
 
-**GARRICK (giọng trầm đục, kiên quyết):**  
-"Nói với Viện Hàn Lâm của anh rằng: Elowen, Nerina hay Lyra dùng thế nào là việc của họ. Còn tôi là người giữ núi. Đá có quy luật của đá — muốn vững thì phải tự mình đứng, không dựa vào thứ đồ đi mượn không rõ nguồn gốc!"
-
-**SỨ GIẢ (tái mặt, cố nói thêm):**  
-"Nhưng ngài Garrick, thảm họa đang lan rộng..."
-
-**GARRICK (liếc nhìn sắc lạnh):**  
-"Có sập núi thì tôi lấy thân mình đỡ. Mời anh về cho."
-
-Kuro ngồi ở góc quán ăn đối diện sảnh đá, khẽ nhếch môi cười nhẹ — lần đầu tiên anh thấy một người dứt khoát từ chối cái bẫy đó đến vậy.
+Khi người thợ mỏ cuối cùng thoát ra, ngay lúc trần hang sụp hẳn, một thanh cự kiếm đá nguyên khối phát sáng cam (*Terra*) trồi lên từ lòng đất, nâng đỡ cả ngọn núi thay cho ông — chọn người đàn ông có ý chí cứng rắn hơn cả đá tảng.
 
 ---
 
-### CẢNH 3: SẬP HẦM MỎ & BẦY SÂU ĐÁ KHỔNG LỒ (09:00 – 15:00)
+### CẢNH 3: SỰ NGHI NGỜ DÀNH CHO KINH ĐÔ (09:30 – 13:30)
 
 **[HÌNH ẢNH]**  
-Chiều muộn, đúng như toan tính trả đũa của Vespa, một vụ nổ chấn động làm rung chuyển toàn bộ **Hầm Mỏ Số 3**! Khói bụi bốc lên mù mịt, hàng chục thợ mỏ bị kẹt bên trong khi trần hầm bắt đầu nứt toác và **4 con Sâu Đá Thiết Giáp** (dài hơn 10 mét, răng nhọn hoắt) trồi lên từ lòng đất!
+Tại sảnh đá của pháo đài, sứ giả từ Kinh Đô mang tới một hộp quà sang trọng do Viện Hàn Lâm gửi tặng: **chiếc đồng hồ bỏ túi khảm đá quý** chạm khắc hình dãy núi, kèm một công văn cứng rắn của **Đại Nguyên Soái Malrik** yêu cầu Garrick báo cáo định kỳ về lực lượng Thạch Vệ.
 
-**GARRICK (gầm lên):**  
-"4 Thạch Vệ! Lập tường khiên bảo vệ lối ra cho thợ mỏ! Tôi vào trong chặn trần hầm!"
+Garrick đặt mạnh cốc sắt xuống bàn đá (*CỐP!*), ánh mắt sắc bén nhìn chằm chằm vào cả công văn lẫn hộp quà.
 
-**[HÀNH ĐỘNG]**  
-4 Thạch Vệ lập tức xếp thành hàng ngang trước cửa hầm, dùng đại khiên đá hứng trọn cú húc như búa tạ của 2 con Sâu Đá, chân lún sâu xuống đất nhưng không lùi một bước — thể hiện sức phòng thủ cực kỳ đáng nể.
+**GARRICK (giọng trầm đục, đầy cảnh giác):**  
+"Nói với đám người ở Kinh Đô — dù là tên **Malrik** hống hách hay viện học giả của các anh — rằng tôi không nhận. Tự dưng khắp nơi có quái vật ADA tấn công, và đúng lúc đó triều đình lại hết gây sức ép rồi lại cử người đi tặng quà từng vùng... Kinh Đô đang có âm mưu gì đó. Cậu mang về hết đi!"
 
-Bên trong hầm tối om, Garrick dùng thanh cự kiếm *Terra* cắm xuống đất, dựng lên những cột đá khổng lồ chống đỡ trần hầm đang sập. Nhưng khi ông đang dồn hết sức giữ trần hang cho nhóm thợ mỏ cuối cùng chạy ra, con Sâu Đá thứ 4 bất ngờ đục xuyên vách đá từ **phía sau lưng** Garrick!
-
-**GARRICK (không thể rút kiếm vì trần hầm sẽ sập đè chết thợ mỏ):**  
-"Chết tiệt...!"
-
-**[HÀNH ĐỘNG CỦA KURO]**  
-Trong bóng tối đặc quánh của hầm mỏ, thanh *Vô Ảnh* vẫn nằm yên sau lưng Kuro. Anh lướt nhanh qua khe đá, bật người lên cao rồi **đạp thẳng hai chân vào phần khớp cổ** của con Sâu Đá thứ 4!  
-*RẦM!* Lực đá khủng khiếp ép con quái vật nặng hàng tấn chúi đầu xuống sàn đá, nứt toác lớp giáp cổ và bất tỉnh ngay lập tức.
-
-Garrick ngoái lại, sững sờ nhìn chàng lữ khách áo choàng đen đang đứng giữa làn bụi đá.
-
-**KURO (nói gọn):**  
-"Đoàn thợ mỏ ra hết rồi. Ông rút kiếm đi."
-
-Garrick gật đầu mạnh, vung *Terra* đánh sập cửa hang để nhốt lũ quái vật bên trong rồi lao ra ngoài an toàn.
+Kuro ngồi bên ngoài hành lang nghe thấy, khẽ mỉm cười nể phục sự nhạy bén của người giữ núi.
 
 ---
 
-### CẢNH 4: LỜI KHEN CỦA NGƯỜI GIỮ NÚI (15:00 – 19:00)
+### CẢNH 4: THIẾT KHỐI GOLEM-ZERO — TRẬN ĐẤU NẶNG ĐÔ TRƯỚC CỬA HẦM (13:30 – 18:30)
 
-**[HÌNH ẢNH]**  
-Buổi tối bên đống lửa trại trước pháo đài. Garrick ngồi băng bó vết trầy trên vai, rót cho Kuro một bát rượu mạnh.
+**[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
+Quảng trường cửa Hầm Mỏ Số 3 lát đá tảng xám, chạy ngang ở giữa là hai đường ray sắt chở quặng. Cách sau lưng **GARRICK** đúng năm bước là đội hình tường khiên của **4 Thạch Vệ** đang che chắn cho gần ba chục thợ mỏ chưa kịp chạy xuống dốc. Phía bên phải là vách đá dựng đứng, đất rung bần bật vì dư chấn.
 
-**GARRICK (cười sảng khoái):**  
-"Cậu trẻ, cú đá trong hầm tối lúc nãy không phải của người bình thường đâu nhé! Mà cậu cũng kỳ lạ thật — đi du hành một mình giữa lúc thiên hạ loạn lạc thế này, lại còn đeo kiếm quấn vải kín mít."
+Cửa hầm nổ tung. Giữa màn bụi mù mịt, **#06 GOLEM-ZERO (Thành viên ADA Hội)** nặng hàng chục tấn lù lù bước ra — thân hình ghép từ đá đen và lõi tinh thể tím rực, dấu ấn **ADA** khắc sâu trên tấm ngực đá.
 
-**KURO (nhấp một ngụm rượu, ánh mắt ấm áp hơn thường ngày):**  
-"Tôi chỉ ngưỡng mộ những người như ông thôi. Hôm nay lúc hầm sập, tôi thấy ông thà tự mình bị thương chứ nhất quyết không đụng vào chiếc hộp kia."
+**[THĂM DÒ & LEO THANG]**  
+Golem-Zero không nói một lời, giáng thẳng hai nắm đấm khổng lồ xuống mặt đường ray. Hai thanh sắt cong vẹo bật tung lên trời; sóng xung kích hất bụi đá bay rát mặt, làm nhóm thợ mỏ phía sau loạng choạng. 4 Thạch Vệ đồng loạt cắm đại khiên xuống đất, dựng bức tường thạch anh hứng trọn đợt đá văng, cánh tay tê dại nhưng hàng ngũ không hề xê dịch.
 
-**GARRICK (vuốt râu, giọng trầm xuống):**  
-"Tôi sống cả đời với đá rồi, cậu ạ. Cái gì tự nhiên ban cho thì bền, cái gì tự nhiên rơi xuống từ trên trời... thường là mồi nhử. Tôi cũng đã nhắn tin khuyên nhủ lão Aion và cậu Aurelius rồi — hy vọng những người khác không lún quá sâu."
+Garrick bước lên chắn trước đường ray, vung cự kiếm *Terra* đón trực diện loạt đấm nặng như núi đè của Golem-Zero. Ba nhịp va chạm liên tiếp vang lên như tiếng búa rèn đập vào vách núi (*RẦM — RẦM — RẦM!*). Mùi đá vỡ khét lẹt xộc vào mũi; đôi bốt sắt của Garrick lún sâu xuống mặt đá gần nửa gang tay, khớp vai rung bần bật. Mỗi vết nứt ông chém ra trên cánh tay Golem-Zero đều lập tức hút lực chấn động rồi tự vá lại bằng lớp đá mới dày hơn.
 
-Kuro nhìn Garrick thật lâu. Trong lòng anh chợt dâng lên một sự nhẹ nhõm hiếm hoi: ít nhất, không phải tất cả đều sập bẫy.
+"Càng đánh mạnh... nó càng hút lực." — Garrick thở hắt ra một hơi nặng, mồ hôi chảy ròng qua bộ râu quai nón.
+
+**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & MIỄN NHIỄM DẤU ẤN]**  
+Ở cú đấm thứ tư của Golem-Zero giáng thẳng từ trên đầu xuống, Garrick không giơ kiếm đỡ nữa. Ông trượt nửa bước sang trái, chấp nhận để luồng gió đá sượt rách giáp vai, rồi **cắm phập mũi cự kiếm *Terra* thẳng xuống khe giữa hai đường ray sắt**.
+
+Gân cổ tay Garrick nổi cuộn. Dòng năng lượng cam rực từ *Terra* chạy ngược xuống lòng đất, đảo lộn hoàn toàn kết cấu đá ngay dưới hai bàn chân của Golem-Zero! Hai ống chân đá nặng hàng tấn của con quái vật bỗng mềm nhũn ra như bùn lỏng, khiến cả khối thân khổng lồ của nó mất trụ đổ chúi về phía trước.
+
+Garrick rút mạnh *Terra*, xoay trọn hông lấy đà, vung một đường ngang dứt khoát bổ thẳng vào khe hở giữa lồng ngực Golem-Zero.
+
+*CHOANG!*
+
+Lõi tinh thể vỡ tan tành! Nhưng đúng giây cuối trước khi hóa thành đống cát, một luồng **bụi Đánh Dấu tím đen** bắn thẳng vào ngực Garrick ở cự ly chưa đầy một sải tay! Garrick nín thở, gồng toàn lực phủ lên da một lớp **giáp thạch anh tự nhiên** đặc quánh.
+
+*XÈO!* Làn bụi tím rít lên trên lớp thạch anh, cố bám vào nhưng không thể xuyên qua nổi lớp đá dày đặc và ý chí cứng cỏi của ông, rồi tự tan biến theo gió núi. (Ở tuyến sau, Kuro cũng vừa tung cú song phi hất văng hai tảng đá lở khỏi đường rút lui của nhóm thợ mỏ cuối cùng.)
+
+**[HẬU QUẢ]**  
+Bụi đá từ từ lắng xuống. Quảng trường hầm mỏ im ắng, chỉ còn tiếng thở nặng nhọc của Garrick và đống cát đá xám xịt còn lại của Golem-Zero. Ông phủi lớp bụi thạch anh trên ngực, không hề biết mình vừa thoát khỏi cái bẫy nguy hiểm nhất của ADA Hội.
 
 ---
 
-### CẢNH 5: NỖI LO CỦA VIỆN HÀN LÂM (19:00 – 22:00)
+### CẢNH 5: BÊN ĐỐNG LỬA TRẠI & SÓNG NGẦM Ở KINH ĐÔ (18:30 – 22:00)
 
 **[HÌNH ẢNH]**  
-Tại thư viện Viện Hàn Lâm Kinh Đô, tên sứ giả cúi đầu báo cáo với **Vespa** việc Garrick từ chối thẳng thừng và việc Aion (Thời Gian) cũng không hề mở hộp.
+Buổi tối bên đống lửa trại, Garrick rót rượu mời Kuro, cười sảng khoái khen cú đá của anh và nhắc rằng ông đã nhắn tin trao đổi sự nghi ngờ về **những kẻ đứng sau triều đình Kinh Đô** với **cụ Aion (Thời Gian)**.
 
-**VESPA (tháo kính một mắt lau nhẹ, gương mặt lộ rõ vẻ căng thẳng và lo lắng):**  
-"Không ổn rồi... Muốn thiết lập Đại Trận Phòng Thủ bảo vệ thế giới trước làn sóng thảm họa sắp tới, **bắt buộc phải có sự cộng hưởng của đủ cả 12 Thánh Kiếm** — không thể thiếu một thanh nào."
+**[CHUYỂN CẢNH — ĐẠI SẢNH KINH ĐÔ]**  
+Tại Kinh Đô, **Đại Nguyên Soái Malrik** (ông lão mặt sẹo nghiêm khắc, mặc quân phục đỏ đen đầy uy quyền) đập mạnh tay xuống bản đồ, quát mắng **Vespa** đang đứng cúi đầu nghe lệnh:
 
-**SỨ GIẢ (bối rối):**  
-"Nhưng thưa ngài... Nham và Thời Gian quá thận trọng, còn thanh Bóng Đêm thì đến tung tích cũng không tìm thấy..."
+**MALRIK (giọng gầm gừ đầy tham vọng):**  
+"Bọn Thánh Kiếm cứ tự tung tự tác thế này là không xong! Garrick dám trả lại công văn của ta sao? Vespa, ngươi mau tới Thánh Địa Nhật Quang thuyết phục Aurelius hợp tác với Kinh Đô ngay!"
 
-**VESPA (thở dài, ánh mắt đầy trăn trở):**  
-"Ta hiểu sự cảnh giác của họ. Nếu không thể thuyết phục được ngay, chúng ta chỉ còn cách dồn sức bảo vệ các vùng còn lại và chuẩn bị phương án thu thập dư chấn nguyên tố từ các chiến trường khi họ buộc phải giao chiến thôi. Giờ thì... ta phải đích thân tới **Thánh Địa Nhật Quang**."
+**VESPA (cúi đầu nhẫn nhịn, gương mặt có vẻ bất đắc dĩ trước sự độc đoán của cấp trên):**  
+"Thưa Đại Nguyên Soái... tôi sẽ đích thân tới gặp ngài Aurelius."
 
-Vespa đeo kính lên, nhìn về phía điểm sáng rực rỡ nhất trên bản đồ — **Ánh Sáng (Aurelius)**.
+*(Cảnh này khiến khán giả càng tin chắc Malrik mới là kẻ chủ mưu đứng sau mọi chuyện, còn Vespa chỉ là một học giả tốt bụng bị cấp trên chèn ép!)*
 
 **[HẾT TẬP 5]**

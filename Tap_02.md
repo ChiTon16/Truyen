@@ -1,101 +1,110 @@
-# TẬP 2: CƠN BÃO BÀO TỬ Ở RỪNG NGÀN NĂM
+# TẬP 2: BẢN GIAO HƯỞNG SINH MỆNH Ở RỪNG NGÀN NĂM
 
+**Thể loại tập:** Chữa lành – Bí ẩn – Hồi ức nhận kiếm  
 **Thời lượng dự kiến:** ~22 phút  
 **Bối cảnh chính:** Rừng Ngàn Năm (lãnh thổ của Thánh Kiếm Thảo – Elowen).
 
 ---
 
-### CẢNH 1: NGÔI LÀNG DƯỚI TÁN CỔ THỤ (00:00 – 04:30)
+### CẢNH 1: KHU RỪNG BIẾT HÁT (00:00 – 05:00)
 
 **[HÌNH ẢNH]**  
-Rừng Ngàn Năm xanh thẳm, những tán cây cổ thụ cao vút che kín bầu trời, tia nắng xuyên qua kẽ lá tạo thành những cột sáng lung linh. Kuro bước đi trên con đường mòn phủ rêu, dừng chân tại một ngôi làng gỗ nằm ngay bìa rừng.
+Rừng Ngàn Năm ngập trong ánh nắng sớm xuyên qua kẽ lá. Kuro bước qua một cây cầu treo đã mục nát — nhưng ngay khi anh định bước lên, một luồng ánh sáng xanh ngọc lướt qua: những nhánh cây non từ hai bên bờ tự động vươn ra, đan vào nhau thành **một cây cầu hoa cỏ sống động và vững chắc**.
 
-Tại quảng trường làng, **ELOWEN** (cô gái hiền hậu, tóc nâu cài hoa nhỏ, đeo thanh kiếm *Sylva* ánh lục bảo bên hông) đang quỳ bên một bác tiều phu bị gãy chân. Cô đặt nhẹ mũi kiếm xuống mặt đất — những dây leo xanh mướt mọc lên, quấn quanh vết thương và phát sáng dịu nhẹ, giúp vết thương lành lại nhanh chóng.
+Đứng ở đầu cầu bên kia là **ELOWEN** (21 tuổi, tóc nâu cài hoa nhỏ, thanh *Sylva* ánh lục bảo bên hông) cùng **2 Mộc Vệ** đang đi tuần buổi sáng.
 
-**BÁC TIỀU PHU (xúc động):**  
-"Cảm ơn cô Elowen! Không có cô thì năm nay làng này chẳng biết sống sao."
+**ELOWEN (mỉm cười hiền hậu với Kuro):**  
+"Cây cầu cũ bị mối mọt rồi, anh lữ khách đi lối mới này cho an toàn nhé!"
 
-**ELOWEN (mỉm cười hiền lành):**  
-"Cháu chỉ làm việc mình cần làm thôi. Nhưng dạo này rừng sâu có mùi lạ lắm... bác nhớ dặn mọi người đừng đi quá ranh giới phía Đông nhé."
+**[PHÔ DIỄN KỸ NĂNG ĐỘC ĐÁO — "BẢN GIAO HƯỞNG SINH MỆNH"]**  
+Elowen đặt nhẹ mũi kiếm *Sylva* lên thân một cây cổ thụ khổng lồ rồi nhắm mắt. Từ mũi kiếm lan ra những vòng sóng xanh lục trong suốt xuyên qua lòng đất hàng chục dặm — cô đang **"lắng nghe nhịp tim của cả khu rừng"**. Hàng trăm loài chim và bướm phát sáng bay quanh cô, truyền về thông tin về từng ngọn cỏ, con suối trong vùng.
 
-**[HÌNH ẢNH]**  
-Từ quán trà ven đường, Kuro lặng lẽ quan sát. Một trong **2 Mộc Vệ** (hộ vệ của Elowen, mặc áo choàng lá ngụy trang, đeo cung dài) đi ngang qua bàn Kuro, ánh mắt sắc bén quét qua thanh kiếm quấn vải đen sau lưng anh rồi mới rời đi — cho thấy sự cảnh giác chuyên nghiệp của hộ vệ vùng này.
+Kuro ngồi bên gốc cây gần đó, lặng lẽ mỉm cười khi thấy cách một Thánh Kiếm dùng sức mạnh không phải để phá hủy, mà để nuôi dưỡng sự sống.
 
 ---
 
-### CẢNH 2: DỊCH BÀO TỬ BẤT THƯỜNG (04:30 – 09:00)
+### CẢNH 2: HỒI ỨC — NGÀY THANH KIẾM THẢO CHỌN CHỦ NHÂN (05:00 – 10:00)
 
 **[HÌNH ẢNH]**  
-Chuyển cảnh vào sâu trong khu vực cấm phía Đông Rừng Ngàn Năm. Một cây cổ thụ khổng lồ bỗng dưng nứt toác vỏ, rỉ ra thứ nhựa đen kịt một cách kỳ dị — không rõ nguyên nhân từ đâu.
+Buổi trưa tại trạm thảo dược của làng. Trong lúc Kuro ghé mua chút thuốc băng bó dự phòng cho chuyến đi, một nhóm trẻ con vây quanh đòi Elowen kể lại chuyện xưa.
 
-*XÌ...*
+**[HỒI ỨC (FLASHBACK)]**  
+*5 năm trước.* Elowen khi đó chỉ là một cô bé học việc hái thuốc bình thường, không hề biết võ nghệ. Năm đó Rừng Ngàn Năm gặp đại hạn hán kéo dài, cây Thần Thụ trung tâm héo khô gần chết, dân làng tuyệt vọng bỏ đi.  
+Chỉ có cô bé Elowen gầy gò ngày nào cũng gánh từng thùng nước từ tận dưới thung lũng leo dốc hàng giờ đồng hồ để tưới cho gốc cây, đôi tay rớm máu.
 
-Ngay lập tức, hàng loạt **bào tử độc màu tím đen** bùng phát, lan theo gió rừng hướng thẳng về phía ngôi làng. Cùng lúc đó, lũ quái thú trong rừng bị trúng độc hóa điên, gầm rú lao về phía bìa rừng.
+Một đêm trăng tròn, khi cô bé gục xuống vì kiệt sức bên gốc cây khô, một luồng sáng xanh lục từ bầu trời giáng xuống rễ Thần Thụ. Từ trong lõi gỗ khô mục, **thanh Thánh Kiếm *Sylva*** từ từ đâm chồi nảy lộc, quấn dây leo quanh cổ tay cô bé. Cây Thần Thụ bùng nở hoa trắng rực rỡ chỉ trong một đêm, hồi sinh cả khu rừng.
 
-**[HÌNH ẢNH]**  
-Tại bìa rừng, chuông báo động vang lên dồn dập! Hàng chục con quái thú nhiễm độc từ rừng sâu lao ra như thủy triều. **ELOWEN** bước lên phía trước, cắm nhẹ thanh *Sylva* xuống đất.
-
-*ẦM!*
-
-Trong nháy mắt, **hàng trăm dây leo cổ thụ khổng lồ to bằng cột đình** trồi lên từ lòng đất, quật nát và trói chặt cả đàn quái thú hàng chục con chỉ trong **3 giây**, tạo thành một bức tường thành thực vật sừng sững che kín cả đường chân trời. Sức mạnh áp đảo của một Thánh Kiếm khiến cả hai Mộc Vệ cũng phải ngước nhìn đầy kính phục.
-
-Tuy nhiên, thứ đáng sợ thực sự không phải lũ quái thú — mà là **làn khói bào tử độc màu tím đen vô hình** đang theo gió rừng thổi tràn cùng lúc về phía **10 ngôi làng** nằm rải rác trong bán kính hàng chục dặm.
-
-**ELOWEN (gương mặt đanh lại, trán lấm tấm mồ hôi):**  
-"Lũ quái thú không là gì cả... nhưng bào tử độc đang phát tán ở quá nhiều ngôi làng cùng một lúc! Tầm phủ của *Sylva* không thể vươn tới cả 10 nơi trong vài phút được!"
+**[TRỞ LẠI HIỆN TẠI]**  
+**MỘC VỆ 1 (cười tự hào nói với Kuro đang đứng gần đó):**  
+"Nhiều người ngoài cứ nghĩ Thánh Kiếm chỉ chọn chiến binh mạnh nhất. Nhưng với *Sylva*, nó chọn trái tim không bao giờ bỏ cuộc của cô ấy."
 
 ---
 
-### CẢNH 3: BÀN TAY TRONG BÓNG TỐI (09:00 – 13:30)
+### CẢNH 3: ĐỘC VƯƠNG MALAKOR — ELOWEN THẤT THỦ & CÚ ĐÁ TRONG BÓNG RÂM (10:00 – 16:30)
 
-**[HÌNH ẢNH]**  
-Giữa lúc hỗn loạn ở **khu vực rừng ngoài cách làng chính gần 5 dặm**, Kuro (đang trên đường rời đi) bắt gặp **Mộc Vệ 2** bị một con Báo Đen Nhiễm Độc đánh úp khi đang sơ tán một gia đình tiều phu.
+**[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
+Bìa Đông Rừng Ngàn Năm. Mặt đất bùn ẩm ướt sau cơn sương chiều, chằng chịt rễ cây cổ thụ nổi gồ ghề. Cách sau lưng **ELOWEN** đúng ba sải tay là hàng rào gỗ thấp của trạm y tế — nơi hơn chục người dân vừa ngất vì hít phải bào tử độc đang nằm la liệt. Nếu cô lùi quá ba bước, hàng rào sẽ vỡ.
 
-**[HÀNH ĐỘNG CỦA KURO]**  
-Bóng của tán cổ thụ khẽ rung động. Kuro xuất hiện ngay bên cạnh con báo. Anh vẫn không rút kiếm, dùng mu bàn tay **đập một đòn chuẩn xác vào gáy** khiến con báo cắm đầu xuống đất bất tỉnh, rồi đưa gói thảo dược cho Mộc Vệ 2.
+Từ trong làn sương xám đặc quánh, **MALAKOR (Thành viên số 02 của ADA Hội)** bước ra với tiếng lách cách của lớp vỏ giáp côn trùng đen bóng. Hai chiếc càng lưỡi hái dài quá đầu người rỉ xuống thứ nhựa xanh đen ăn mòn cỏ dại thành khói trắng. Dấu ấn **ADA** nổi rõ trên ngực nó.
 
-**MỘC VỆ 2 (ngỡ ngàng nhìn Kuro):**  
-"Cậu... cậu là ai?! Cảm ơn... nhưng mau đưa gia đình này ra khỏi vùng gió độc đi!"
+**[THĂM DÒ & LEO THANG]**  
+Elowen cắm mũi *Sylva* xuống nền bùn, dựng liên tiếp bốn lớp tường dây leo đan chặt để giữ khoảng cách mười bước chân. Nhưng Malakor chính là khắc tinh của hệ Thảo: loạt đòn chém chéo liên hoàn của nó xẻ nát tường dây leo như cắt giấy ướt, nhựa độc văng tung tóe khiến dây leo mới mọc đã lập tức héo đen. Hai Mộc Vệ lao từ hai bên sườn vào bọc lót đều bị nó hất văng vào thân cây chỉ sau hai nhịp va chạm, ngất lịm trong mùi nhựa đắng ngắt.
 
-Kuro gật đầu, hỗ trợ đưa người dân tới hang trú ẩn an toàn ở bìa rừng ngoài — hoàn toàn **không có mặt ở trạm y tế làng chính**, nên anh không hề hay biết chuyện gì đang xảy ra bên cạnh Elowen.
+Khoảng cách bị ép xuống còn hai sải tay. Malakor rũ cánh, tung ra một đám bụi bào tử cay xè bay thẳng vào mặt Elowen. Mắt cô cay xè mờ đi một thoáng, nhịp thở gắt lên vì mùi độc.
+
+**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & ĐÁNH DẤU]**  
+Trong điểm mù của làn bụi, tiếng gió rít sắc lẹm vang lên từ bên trái. Elowen vội xoay ngang thanh *Sylva* đỡ, nhưng gót ủng da của cô trượt một vệt dài trên lớp bùn nhão.
+
+*KENG!*
+
+Chiếc càng trái của Malakor đè nặng xuống lưỡi *Sylva*, ép cổ tay mảnh khảnh của Elowen gập ngược xuống sát mặt đất. Trước khi cô kịp rút chân lấy lại thăng bằng, đầu gai nhọn ở càng phải của Malakor đã chọc thẳng vào hõm vai trái cô.
+
+*PHẬP!*
+
+Elowen hít mạnh một hơi đứt quãng. Một luồng nhiệt lạnh buốt chạy dọc xương quai xanh — **Dấu Ấn Kiểm Soát** màu tím sẫm khắc gọn lên vai cô rồi lập tức ẩn sâu vào mạch máu. Cánh tay trái cô tê dại, thanh *Sylva* tuột khỏi tay, văng cắm xuống vũng bùn cách đó hai bước.
+
+"Đánh dấu xong." — Giọng Malakor rít qua kẽ hàm. Nó giơ cao cả hai lưỡi hái, bóng đen phủ kín gương mặt tái nhợt của Elowen đang ngã tựa vào hàng rào gỗ.
+
+**[BƯỚC NGOẶT — KURO ĐẾN MUỘN MỘT NHỊP & MALAKOR RÚT LUI]**  
+Không có tiếng bước chân. Ngay khoảnh khắc hai lưỡi hái bổ xuống cách trán Elowen chưa đầy hai gang tay, vệt bóng đổ dài của gốc cổ thụ ngay sát hàng rào bỗng xé toạc.
+
+**KURO** (mũ trùm kéo sâu che kín nửa mặt) đã đứng chắn ngang. Anh xoay trụ trên mũi chân trái, hông vặn gọn hết biên độ, tung **một cú đá gót tạt ngang** đánh thẳng vào khớp khuỷu càng phải của Malakor.
+
+*RẮC!*
+
+Tiếng vỏ giáp cứng nứt toác vang giòn tan. Lực đá gọn và nặng đến mức cả thân hình cao lớn của Malakor bị hất trượt ngược trên nền bùn hơn ba mét, cày thành hai rãnh sâu. Nó khựng lại, khớp càng run lên nhè nhẹ, đôi mắt côn trùng nheo lại nhìn kẻ mặc áo choàng đen không hề lộ sát khí trước mặt.
+
+"Kẻ vô danh nào nữa đây..." — Malakor lùi nửa bước vào làn sương, thấy dấu ấn trên vai Elowen đã chìm hẳn. "Mục tiêu xong rồi. Ta không rảnh tốn sức."
+
+Một quả cầu bào tử nổ bung ngay chân nó, che kín tầm nhìn. Khi gió thổi tan lớp sương mù, Malakor đã **lẩn sâu vào rừng rút lui mất dạng**.
+
+**[HẬU QUẢ]**  
+Khu rừng im bặt, chỉ còn tiếng ho khan của dân làng sau hàng rào và tiếng thở dốc yếu ớt của Elowen. Khi cô khó nhọc mở mắt ra khỏi làn khói cay, chàng lữ khách áo choàng đen đã biến mất — chỉ còn thanh *Sylva* được nhặt lên, đặt ngay ngắn bên cạnh đầu gối cô.
 
 ---
 
-### CẢNH 4: SỰ LỰA CHỌN BẤT ĐẮC DĨ (13:30 – 18:30)
-
-**[HÌNH ẢNH — TẠI TRẠM Y TẾ LÀNG CHÍNH]**  
-Trưởng làng chạy hớt hải vào trạm y tế, trên tay ôm chiếc hộp gỗ có dấu niêm phong của **Viện Hàn Lâm Kinh Đô**.
-
-**TRƯỞNG LÀNG (khẩn thiết):**  
-"Cô Elowen! Bào tử đang lan tới 10 ngôi làng cùng lúc rồi! Chỉ có bảo vật khuếch đại tầm xa của Kinh Đô mới cứu kịp tất cả thôi!"
+### CẢNH 4: MÓN QUÀ THẢO DƯỢC TỪ HỌC GIẢ VESPA (16:30 – 19:30)
 
 **[HÌNH ẢNH]**  
-Elowen cắn chặt môi, nhìn chiếc hộp gỗ rồi nhìn những đứa trẻ đang thoi thóp trước mặt. Cô do dự trong 3 giây — nỗi sợ về một vật phẩm không rõ nguồn gốc đối đầu với trách nhiệm của người bảo hộ.
+Sau trận chiến, Elowen nén đau ở vai, dùng **Mưa Phấn Hồi Sinh** chữa lành dần cho dân làng. Đúng lúc cô đang pha chế thuốc giải độc thì học giả **VESPA** (đang đi khảo sát thực vật học ở Rừng Ngàn Năm) ghé trạm y tế hỏi thăm và tận tay trao cho cô **một chiếc bình pha lê ướp sương cổ đại** — món quà giúp giữ tươi và nhân đôi dược tính của mọi loại thảo dược.
 
-Cuối cùng, một đứa bé ho dữ dội. Elowen nhắm mắt, đưa tay mở hộp, gắn **Vỏ Kiếm Cộng Hưởng** vào thanh *Sylva*.
+**VESPA (mỉm cười hiền hậu):**  
+"Tôi nghe tin cô vừa bị quái vật ADA tập kích. Mong chiếc bình này giúp cô đỡ vất vả hơn khi chăm sóc 10 ngôi làng quanh đây."
 
-*VÙ!*
-
-Không có tiếng nổ tà ác nào cả. Ngược lại, một luồng ánh sáng xanh ngọc **tinh khiết và ấm áp đến lạ thường** bùng lên, xua tan toàn bộ mây bào tử độc trong bán kính hàng dặm chỉ trong tích tắc. Lũ quái thú bên ngoài cũng dừng lại và bỏ chạy.
-
-**ELOWEN (thở dốc, sững sờ nhìn thanh kiếm của mình):**  
-"Nó... thực sự không có tác dụng phụ gì cả? Mọi người... đều an toàn rồi..."
+Elowen cảm kích nhận lấy món quà và đặt nó ngay bên bàn làm việc cạnh thanh *Sylva*.
 
 ---
 
-### CẢNH 5: QUÂN DOMINO ĐẦU TIÊN (18:30 – 22:00)
+### CẢNH 5: BỨC THƯ CHIA SẺ & BÓNG DÁNG QUYỀN LỰC KINH ĐÔ (19:30 – 22:00)
 
 **[HÌNH ẢNH]**  
-Buổi chiều tà yên bình trở lại. Elowen ngồi bên bàn gỗ, cẩn thận viết một bức thư gửi cho **Kael (Lửa)** và các Thánh Kiếm khác mà cô quen biết, kể lại sự việc Kinh Đô gửi bảo vật hỗ trợ và xác nhận rằng *"nhờ có nó, cả ngôi làng đã được cứu sống mà không hề có dấu hiệu bất thường nào"*.
+Hoàng hôn buông xuống khu rừng ngập tràn hương hoa. Elowen viết thư gửi cho **Nerina (Thủy)** và **Kael (Lửa)** cảnh báo về quái vật mang dấu ấn **ADA**, đồng thời nhắc rằng dù **Đại Nguyên Soái Malrik** ở Kinh Đô dạo này liên tục gửi công văn gây sức ép đòi các Thánh Kiếm quy phục triều đình, nhưng may mà vẫn có những học giả tử tế như **Vespa** đứng ra giúp đỡ các vùng đất.
 
-**[HÌNH ẢNH — CẢNH CUỐI]**  
-Ngoài bìa rừng, Kuro đứng tựa lưng vào gốc cây cổ thụ nhìn vào làng. Khi thấy ánh sáng xanh ngọc lúc chiều, anh thoáng cảm thấy **một gợn sóng lạ lùng rất mảnh** lẫn trong gió — hơi giống luồng khí lạnh anh từng cảm nhận đêm rời khỏi thị trấn của Kael.
+Ngoài bìa rừng cách làng vài dặm, Kuro đang buộc lại dây giày chuẩn bị lên đường thì bỗng khựng lại. Anh đưa tay đón một cánh hoa xanh vừa bay theo gió tới — trong khoảnh khắc, anh thoáng cảm thấy một **độ lạnh rất mảnh** lẫn trong mùi hương dịu ngọt của cánh hoa.
 
-Kuro ngước nhìn bầu trời hoàng hôn, khẽ nhíu mày suy nghĩ.
+**KURO (lẩm bẩm, khẽ nhíu mày):**  
+"Lò Rèn có ma thú bất thường, Rừng Ngàn Năm lại có dịch héo úa lạ... Dạo này đất trời khó hiểu thật."
 
-**KURO (lẩm bẩm):**  
-"Cả ở Lò Rèn lẫn Rừng Ngàn Năm... quái thú và thiên tai đều bùng phát dữ dội bất thường. Trùng hợp thôi sao?"
-
-Anh quay người rời khỏi Rừng Ngàn Năm, tiếp tục chuyến du hành về phía **Quần Đảo Bão Tố**.
+Anh thả cánh hoa bay theo gió, bước tiếp về phía biển lớn.
 
 **[HẾT TẬP 2]**

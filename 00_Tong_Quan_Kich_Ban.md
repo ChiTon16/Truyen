@@ -11,7 +11,10 @@ Trong một thế giới nơi 12 Thánh Kiếm nguyên tố phân tán cho nhữ
 * **11 Thánh Kiếm sĩ có quen biết nhau:** Dù mỗi người phụ trách bảo vệ một vùng lãnh thổ riêng biệt, họ vẫn biết mặt và giữ liên lạc/tôn trọng lẫn nhau như những người cùng gánh vác trọng trách thế giới.
 * **Ít ai biết đến Kuro:** Vì Kuro luôn ẩn dật, du hành một mình và không tham gia các buổi họp mặt, chỉ **rất ít người** trong số 11 Thánh Kiếm (như *Ánh Sáng – Aurelius* hoặc *Thời Gian – Aion*) từng biết mặt hoặc tiếp xúc trực tiếp với anh. Đa số chỉ nghe danh về một "Thánh Kiếm Bóng Đêm" thoắt ẩn thoắt hiện.
 * **Sự thật ngầm hiểu:** Dù **người đời và giới quý tộc** đánh giá Bóng Đêm là thanh kiếm yếu nhất (vì không có chiến tích phô trương), nhưng bản thân **11 Thánh Kiếm sĩ đều ngầm hiểu Bóng Đêm không hề yếu** — một thanh kiếm tồn tại tách biệt và không để lại dấu vết mới là thứ khó lường nhất.
-* **Ngoại lệ thông minh (2 người không bị kiểm soát):** **Garrick (Nham)** và **Aion (Thời Gian)** kiên quyết không dùng Bảo Vật Cộng Hưởng nên thoát khỏi sự kiểm soát của Vespa. Khi biến cố nổ ra, họ bị kẹt lại bảo vệ dân tị nạn tại vùng của mình (và hỗ trợ thông tin/hậu phương cho Kuro), trong khi **9 Thánh Kiếm còn lại** (bao gồm cả *Ánh Sáng*) bị kiểm soát hoàn toàn.
+* **Cơ chế hai tầng của Vespa (Món Quà & Dấu Ấn ADA):**
+  1. **Món Quà Thu Hút Sức Mạnh:** Vespa (dưới vỏ bọc học giả thân thiện từ Kinh Đô) tặng cho mỗi Thánh Kiếm sĩ một **món quà cá nhân cực kỳ phù hợp với sở thích/công việc của họ** (búa rèn cho Kael, bình tinh thể thảo dược cho Elowen, trâm ngọc trai cho Nerina...). Những món quà này âm thầm **thu hút và tích trữ sức mạnh nguyên tố của họ về cho Vespa**.
+  2. **Dấu Ấn Kiểm Soát (Từ ADA Hội):** Các thành viên ADA Hội trực tiếp giao chiến để **đánh dấu (khắc Dấu Ấn ẩn)** lên cơ thể các Thánh Kiếm — đây là công cụ giúp Vespa kiểm soát hoàn toàn họ khi biến cố nổ ra ở Tập 10.
+* **Ngoại lệ thông minh (2 người không bị kiểm soát):** **Garrick (Nham)** và **Aion (Thời Gian)** ngay từ đầu đã **nghi ngờ Vespa** nên từ chối nhận quà, đồng thời đẩy bật được đòn Đánh Dấu của ADA Hội. Họ hoàn toàn tự do để hỗ trợ Kuro ở trận chiến cuối cùng đối đầu với các Thánh Kiếm bị điều khiển và nhóm ADA còn lại.
 * **Kuro (Bóng Đêm):** Không giữ vùng đất nào, không có hộ vệ, du hành khắp nơi như một lữ khách vô danh. Nhờ đi nhiều, anh hiểu rõ tính cách tốt đẹp lẫn phong cách chiến đấu của cả 11 người.
 
 ### 2.2. Hệ Thống Hộ Vệ (Phân Tầng Sức Mạnh)
@@ -26,6 +29,14 @@ Trong một thế giới nơi 12 Thánh Kiếm nguyên tố phân tán cho nhữ
   3. **Trảm Không Gian:** Lưỡi kiếm *Vô Ảnh* đủ sắc bén để **chém đứt chính không gian**, tạo vết rách tối đen nuốt gọn đòn đánh từ xa hoặc chém xuyên qua phòng tuyến không gian.
   4. **Nhật Thực Toàn Phần (Tuyệt kỹ tối thượng):** Tự phóng ra màn đêm nguyên thủy từ bên trong thanh kiếm, nuốt chửng cả ánh sáng chói lòa nhất của *Số 1*.
 * **Kỹ năng sử dụng đa kiếm (Thuần thục & Linh hoạt):** Ai cũng có thể cầm nhiều Thánh Kiếm, nhưng chỉ Kuro đủ trình độ kiếm thuật và sự am hiểu từng nguyên tố để xoay tua, đổi kiếm giữa không trung và kết hợp nguyên tố mượt mà đến mức áp đảo cả **Ánh Sáng (Số 1)** lẫn **Vespa**.
+
+### 2.4. Tổ Chức Quái Vật Bí Ẩn: ADA Hội (10 Quái Vật Cực Mạnh)
+* **Bề ngoài (Ở Phần 1 — Cú lừa khán giả):** **ADA Hội** xuất hiện như một tổ chức phản diện độc lập gồm **10 quái vật cổ đại có trí tuệ và sức mạnh cực lớn**, liên tục tấn công các Thánh Kiếm khắp đại lục. Trong các cuộc chiến, có Thánh Kiếm thắng và tiêu diệt chúng, nhưng cũng có Thánh Kiếm bị đánh bại và phải nhờ **Kuro bí mật ra tay cứu giúp**.
+* **Nhiệm vụ thật sự — Đánh Dấu Kiểm Soát (Dấu Ấn):** Mục đích chính của ADA Hội không phải giết các Thánh Kiếm, mà là **lén đánh dấu (khắc Dấu Ấn Kiểm Soát ẩn)** lên cơ thể của họ trong lúc giao chiến (kể cả khi thành viên ADA bị giết, đòn phản công hoặc mảnh vỡ cuối cùng vẫn kịp in dấu). Song song đó, học giả **Vespa** tặng cho từng người một **món quà cá nhân phù hợp** để âm thầm **thu hút sức mạnh nguyên tố** của họ về cho hắn.
+* **Cú Twist & Số Phận 10 Thành Viên:**
+  * **5 thành viên ADA bị tiêu diệt** trong Tập 1–7 (`#04 Valkor`, `#03 Abyssal`, `#05 Nyx-Wing`, `#08 Voltaic`, `#06 Golem-Zero`); **2 thành viên thoát ở Phần 1** (`#02 Malakor`, `#07 Cryo-Fang`) sẽ bị tiêu diệt ở Phần 2–3.
+  * **3 thành viên mạnh nhất sống sót đến Trận Chiến Cuối Cùng:** **#01 Aegis-Rex**, **#09 Mirage**, và **#10 Siphon** — khi thân phận thật của **Vespa** (chủ nhân tối cao của ADA Hội) bị phơi bày.
+  * Riêng **Garrick (Nham)** và **Aion (Thời Gian)** cản/đẩy ngược được Dấu Ấn (và từ chối Vỏ Kiếm) nên không bị kiểm soát.
 
 ---
 

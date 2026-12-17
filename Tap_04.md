@@ -1,81 +1,106 @@
-# TẬP 4: CÂY CẦU GIỮA BÃO TỐ CAO NGUYÊN
+# TẬP 4: CUỘC ĐUA TRÊN TẦNG MÂY — PHONG KIẾM & LÔI KIẾM
 
+**Thể loại tập:** Phiêu lưu tốc độ – Hồi ức nhận kiếm – Trò chơi phản xạ với Kuro  
 **Thời lượng dự kiến:** ~22 phút  
-**Bối cảnh chính:** Cao Nguyên Gió (lãnh thổ của Thánh Kiếm Phong – Lyra) & Tháp Đồng Hồ Cát (cảnh chuyển của Aion & Aurelius).
+**Bối cảnh chính:** Cao Nguyên Gió (lãnh thổ của Thánh Kiếm Phong – Lyra), có sự góp mặt của Thánh Kiếm Lôi – Raiden.
 
 ---
 
-### CẢNH 1: CUỘC ĐỐI THOẠI CỦA NHỮNG NGƯỜI ĐỨNG ĐẦU (00:00 – 04:00)
+### CẢNH 1: CUỘC CÁ CƯỢC TỐC ĐỘ GIỮA BẦU TRỜI (00:00 – 06:00)
 
 **[HÌNH ẢNH]**  
-Tại đỉnh **Tháp Đồng Hồ Cát**, ánh nắng vàng rực chiếu qua những ô cửa kính lớn. **AION** (Thánh Kiếm Thời Gian, cụ ông 60 tuổi râu tóc bạc dài) đang ngồi bên bàn trà cùng hình ảnh phản chiếu từ xa (ma pháp truyền tin) của **AURELIUS** (Thánh Kiếm Ánh Sáng — **tóc trắng dài** óng ả, giáp bạc viền vàng uy nghi).
+**Cao Nguyên Gió** rực nắng với những hẻm núi sâu hun hút và các tầng mây trắng trôi ngang đỉnh núi.
 
-**AURELIUS (giọng điềm đạm, hơi cau mày):**  
-"Elowen, Nerina và cả Kael đều đã xác nhận bảo vật của Viện Hàn Lâm thực sự giúp họ cứu được người dân khỏi thảm họa bất thường gần đây. Nhưng... sao lão tiền bối vẫn chưa chịu nhận?"
+Đột nhiên, hai vệt sáng — một màu **xanh ngọc** và một màu **vàng chớp** — lao vút qua đầu Kuro đang đi bộ trên con đường mòn, tạo ra luồng gió thổi bay cả mũ trùm áo choàng của anh!
 
-**AION (nhấp một ngụm trà, đôi mắt sâu thẳm nhìn chiếc đồng hồ cát đang chảy ngược nhẹ):**  
-"Cậu cũng chưa nhận mà, Aurelius. Sức mạnh tăng tiến quá nhanh mà không rõ cái giá phải trả... luôn đáng ngờ. À, nhân tiện, dạo này cậu có nghe tin tức gì về **cậu trai giữ thanh Bóng Đêm** không?"
+**GIỌNG NỮ VANG TỪ TRÊN TRỜI (LYRA — cười khoái chí):**  
+"Chậm quá rồi đấy Raiden! Thua là phải khao cả đội Phong Hành Giả một chầu thịt nướng nhé!"
 
-**AURELIUS (khẽ mỉm cười, ánh mắt đầy tôn trọng):**  
-"Kuro ấy ạ? Vẫn thoắt ẩn thoắt hiện như gió thôi. Người đời cứ đồn Bóng Đêm là thanh kiếm yếu nhất... nhưng cả cháu và lão tiền bối đều hiểu rõ: một thanh kiếm không bao giờ để lộ sơ hở mới là thứ không thể xem thường."
+**GIỌNG NAM ĐẦY HỨNG KHỞI (RAIDEN — Thánh Kiếm Lôi):**  
+"Đừng có đắc ý sớm! Tôi mới chạy có nửa tốc độ thôi!"
+
+**[PHÔ DIỄN KỸ NĂNG ĐỘC ĐÁO]**  
+* **Lyra (*Zephyr*) — *Đôi Cánh Khí Lưu & Bước Nhảy Siêu Thanh*:** Cô tạo ra hai luồng khí nén hình cánh chim sau lưng, trượt trên các dòng khí nóng bốc lên từ hẻm núi, bẻ cua 90 độ sát vách đá cực kỳ mượt mà, để lại những vòng sóng âm trắng muốt.
+* **Raiden (*Fulmen*) — *Lôi Ảnh Phân Thân (Lightning Flicker)*:** Thay vì chạy thường, Raiden cắm mũi kiếm lên không trung phóng ra những tia sét dẫn đường, rồi hóa thân thành dòng điện **nhảy cóc tức thời** từ tia sét này sang tia sét khác giữa các đám mây!
+
+Cuộc đua kết thúc hòa khi cả hai cùng đáp xuống đỉnh tháp canh của Cao Nguyên trong tiếng vỗ tay phấn khích của **3 Phong Hành Giả** và **3 Lôi Vệ**.
 
 ---
 
-### CẢNH 2: CAO NGUYÊN GIÓ & CÂY CẦU TREO (04:00 – 08:30)
+### CẢNH 2: HỒI ỨC — CÔ BÉ ĐƯA THƯ & CƠN BÃO ĐỊNH MỆNH (06:00 – 10:30)
 
 **[HÌNH ẢNH]**  
-Chuyển cảnh sang **Cao Nguyên Gió** — vùng đất hùng vĩ với những vách đá dựng đứng và hàng loạt cây cầu treo khổng lồ nối liền các đỉnh núi. Gió thổi lồng lộng.
+Buổi chiều bên đống lửa trại trên đỉnh cao nguyên, nhóm của Lyra và Raiden nướng thịt và trò chuyện vui vẻ. Kuro tình cờ đi ngang qua trạm dừng chân nên được Lyra nhiệt tình kéo vào ăn cùng.
 
-Kuro đang đi bộ qua một cây cầu treo dài bắc qua vực thẳm cùng một đoàn người hành hương. Đột nhiên, một cô gái tóc xanh ngọc cột đuôi ngựa cao (**LYRA** — Thánh Kiếm Phong) từ trên cao đáp nhẹ xuống lan can cầu, khăn choàng dài bay phần phật.
+Trong lúc nói chuyện, một cậu bé trong làng hỏi Lyra làm sao cô có được thanh *Zephyr*.
 
-**LYRA (nhanh nhẹn, cười rạng rỡ):**  
-"Mọi người đi nhanh lên nhé! Đằng kia áp suất không khí đang tụ lại rất lạ, sắp có bão lớn rồi!"
+**[HỒI ỨC (FLASHBACK)]**  
+*6 năm trước.* Lyra khi đó chỉ là một cô bé đưa thư liều lĩnh chuyên chạy qua các cây cầu treo giữa bão để chuyển thuốc men cho các bản làng bị cô lập. Một ngày nọ, cơn bão thế kỷ thổi bay cây cầu khi cô đang chạy giữa chừng. Rơi xuống vực sâu, Lyra vẫn ôm chặt túi thuốc vào lòng, không chịu buông tay.
 
-Theo sau cô là **3 Phong Hành Giả** (đeo mặt nạ nửa mặt, mang cung và đoản kiếm), đang chia nhau ra cột dây neo gia cố lại các trụ cầu bằng tốc độ đáng kinh ngạc.
+Ngay giữa tâm bão, một cơn gió kỳ lạ bỗng nâng bổng cô lên, và **thanh Thánh Kiếm *Zephyr*** hiện ra ngay trước mặt, cuốn quanh tay cô như một lời đáp lại tinh thần tự do không khuất phục.
+
+**[TRỞ LẠI HIỆN TẠI]**  
+**RAIDEN (cười mỉm, khoanh tay):**  
+"Còn tôi thì nhàm chán hơn nhiều — đang tập kiếm dưới mưa dông thì bị sét đánh trúng... mở mắt ra đã thấy thanh *Fulmen* nằm trong tay rồi."
+
+Mọi người bật cười sảng khoái. Kuro ngồi nghe, cảm thấy sự ấm áp chân thành toát ra từ những con người này.
 
 ---
 
-### CẢNH 3: UY THẾ CỦA PHONG KIẾM & CÁI BẪY CHÂN KHÔNG (08:30 – 18:30)
+### CẢNH 3: TRÒ CHƠI PHẢN XẠ & CHỚP MẮT CỦA BÓNG ĐÊM (10:30 – 16:30)
 
 **[HÌNH ẢNH]**  
-Bầu trời bỗng tối sầm lại! Một **cơn lốc xoáy màu xám tím** cuộn lên từ đáy vực, kéo theo cả một đàn **hơn 30 con Dực Long Bão Tố** lao lên tấn công cây cầu treo dài hàng cây số.
+Ăn uống xong, một trong **3 Phong Hành Giả** (người trẻ tuổi nhất, rất tự hào về tốc độ bắn cung của mình) để ý thấy Kuro luôn giữ phong thái cực kỳ điềm tĩnh dù ngồi cạnh 2 Thánh Kiếm. Anh ta vui vẻ thách đố một trò chơi nhỏ:
 
-**LYRA (rút thanh kiếm mảnh *Zephyr*, mỉm cười tự tin):**  
-"Đừng hoảng! Giao bầu trời này cho tôi!"
+**PHONG HÀNH GIẢ TRẺ (cười tự tin, cầm cung gắn mũi tên bọc bông):**  
+"Này anh lữ khách, ở Cao Nguyên tụi tôi có trò thử phản xạ! Nếu anh né được 3 mũi tên bọc bông của tôi từ khoảng cách 10 bước, tôi sẽ tặng anh bản đồ đường tắt đẹp nhất vùng này!"
 
-**[HÀNH ĐỘNG THỊ UY CỦA LYRA]**  
-Lyra đạp gió lao vút lên tầng mây cao nhất, vung thanh *Zephyr* một vòng tròn cực đại.
+Lyra và Raiden cũng tò mò ngồi xem. Kuro khẽ cười, đứng dậy gật đầu nhận lời.
 
-*VÚT — ẦM!*
+**[HÀNH ĐỘNG — NHÁ HÀNG KỸ NĂNG "ẢO ẢNH MÀN ĐÊM"]**  
+* **Mũi tên thứ 1:** Lao vút đi với tốc độ cực cao nhờ luồng gió trợ lực. Kuro chỉ nghiêng đầu sang phải 2 centimet — mũi tên sượt qua lọn tóc đen.
+* **Mũi tên thứ 2 & 3 (Bắn liên tiếp theo đường cong gió):** Phong Hành Giả dùng kỹ năng bẻ hướng gió khiến 2 mũi tên vòng từ hai bên sườn kẹp chặt Kuro không lối thoát!
+* Ngay khoảnh khắc 2 mũi tên bọc bông tưởng như đã **đâm trúng vai Kuro** — trước mắt mọi người, hình bóng Kuro ở vị trí đó bỗng **nhòe đi rồi tan nhẹ thành một làn sương tối bay theo gió** (một thoáng sơ khai của **Ảo Ảnh Màn Đêm**!).
+* Một giây sau, Kuro đã đứng ngay bên cạnh đống lửa, trên tay cầm gọn cả 2 mũi tên bọc bông lúc nào không hay.
 
-Một **nhát chém bão táp khổng lồ** xẻ toạc cả tầng mây đen dày đặc trên bầu trời Cao Nguyên, thổi bay và chém rụng toàn bộ đàn hơn 30 con Dực Long chỉ trong một hơi thở! Bầu trời phía trên lập tức quang đãng trở lại.
+Cả nhóm Phong Hành Giả há hốc mồm. Riêng **Raiden (Lôi)** và **Lyra (Phong)** lập tức đứng bật dậy, ánh mắt sắc bén hẳn lên!
 
-Tuy nhiên, dưới lòng vực sâu, thiết bị của Vespa bất ngờ tạo ra **hàng loạt vùng chân không cục bộ** hút thẳng vào **3 cây cầu treo** cùng lúc — làm đứt dây neo và khiến hàng chục người hành hương rơi tự do!
+**RAIDEN (nheo mắt nhìn làn sương tối vừa tan, giọng hạ thấp đầy nể trọng):**  
+"Vừa rồi không phải tốc độ thông thường... Hình ảnh đó tan biến như màn đêm vậy. Anh bạn, rốt cuộc anh là ai?"
 
-**LYRA (hoảng hốt từ trên cao nhìn xuống):**  
-"Nếu ta dùng sức gió toàn lực của *Zephyr* để đẩy lên, áp lực chém gió sẽ xé nát cả đoàn người thường mất! Phải điều khiển từng luồng khí nâng đỡ siêu nhỏ cùng lúc..."
+**KURO (trả lại 2 mũi tên cho Phong Hành Giả, cười nhẹ đánh trống lảng):**  
+"Chỉ là chút mẹo đánh lừa thị giác nhờ ánh lửa bập bùng thôi. Tôi xin nhận tấm bản đồ nhé."
 
-Trong khi Kuro ở đầu cầu phía bên này vừa tung cú đá vòng cầu hạ gục con Dực Long cuối cùng rơi xuống chỗ cụ bà và chạy về phía giữa cầu xem tình hình — thì **từ trên không trung cách đó cả trăm mét**, để cứu những người dân sắp rơi xuống đáy vực, Lyra đã không còn thời gian chờ đợi. Cô tra *Zephyr* vào **Vỏ Kiếm Cộng Hưởng**, tạo ra hàng chục luồng gió êm dịu nâng từng người dân lên an toàn.
-
-Kuro dừng bước giữa cầu, ngước nhìn luồng sáng xanh ngọc vừa lóe lên trên trời cao — trong lòng thoáng nhận ra luồng khí lạ quen thuộc như ở Quần Đảo Bão Tố.
+Raiden nhìn Kuro thật lâu rồi khẽ cười, không ép hỏi thêm — trong lòng anh đã có một phỏng đoán đầy thú vị.
 
 ---
 
-### CẢNH 5: BÓNG LƯNG TRONG HOÀNG HÔN (18:30 – 22:00)
+### CẢNH 4: PHỤC KÍCH TRÊN SỐNG NÚI — NYX-WING & VOLTAIC (16:30 – 22:00)
 
-**[HÌNH ẢNH]**  
-Sau khi đưa mọi người sang bờ bên kia an toàn, Lyra quay lại tìm người lữ khách áo choàng đen lúc nãy nhưng Kuro đã đi khuất vào con đường mòn trên đỉnh núi.
+**[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
+Con đường mòn hẹp chạy dọc sống núi Cao Nguyên lúc chiều tà. Bên trái là vực sâu gió rít hun hút, bên phải là vách đá lởm chởm cao dựng đứng. Ngay khi Kuro vừa rẽ khuất xuống con dốc phía dưới, hai luồng áp suất bất thường đồng loạt ập xuống từ tầng mây — **#05 NYX-WING (Ác Dực)** sải cánh dơi đen dài năm mét lao xuống chặn đầu **LYRA**, còn **#08 VOLTAIC (Lôi Linh)** hình người cấu tạo từ sét tím chắn ngang trước mặt **RAIDEN** cách đó mười bước.
 
-**PHONG HÀNH GIẢ 2 (nhìn theo hướng Kuro vừa đi, lẩm bẩm):**  
-"Cô Lyra... người lúc nãy không tầm thường đâu. Tôi đứng trên mỏm đá nhìn xuống rõ mồn một: anh ta di chuyển nhanh hơn cả gió của chúng ta trong tích tắc đó, và sau lưng còn đeo một thanh kiếm quấn vải đen..."
+**[THĂM DÒ & LEO THANG]**  
+* **Cánh phải (Raiden vs. Voltaic):** Không khí khét lẹt mùi ozone. Voltaic hóa thành chớp tím bật liên tục từ vách đá sang mặt đường, tạo ra những loạt va chạm chớp nhoáng. Tiếng *KENG-KENG-KENG* vang dồn dập như sấm nổ sát tai; tay áo haori của Raiden cháy xém từng mảng, khớp ngón tay tê cứng vì dòng điện ngược.
+* **Cánh trái (Lyra vs. Nyx-Wing):** Lyra vừa tốn sức đua tốc độ, nay lại bị dồn vào thế bất lợi vì vách đá bên phải dội ngược hoàn toàn tiếng thét sóng âm chói tai của Nyx-Wing! Đôi cánh khí lưu của *Zephyr* vỡ tan ngay giữa không trung. Màng nhĩ Lyra ù đặc, một dòng máu mảnh rỉ ra từ khóe tai; tầm nhìn chao đảo khiến cô đập mạnh lưng vào vách đá, trượt ngồi xuống đất.
 
-**LYRA (khựng lại, ánh mắt trở nên trầm ngâm đầy thú vị):**  
-"Kiếm quấn vải đen... à? Không lẽ nào..."
+**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & ĐÁNH DẤU]**  
+* **Raiden kết liễu Voltaic:** Đọc được nhịp bật thứ tư của Voltaic từ tảng đá nhô ra ở vách núi, Raiden không né nữa — anh chấp nhận hạ vai trái đón một cú sượt sét nóng rát (một **Dấu Ấn Kiểm Soát** màu tím đen lập tức in hằn dưới bả vai!), dùng chân phải đạp nát tảng đá làm điểm tựa rồi vung *Fulmen* cắt đôi lõi điện của Voltaic. Thực thể sét nổ tan thành những tia lửa tím tắt ngấm.
+* **Lyra thất thủ & Kuro cứu nguy:** Cách đó mười bước, Nyx-Wing lao thẳng xuống vách đá như mũi tên đen, móng vuốt sắc lẹm rạch một vệt ngang xương quai xanh của Lyra — **Dấu Ấn Kiểm Soát** lập tức khắc sâu vào da cô rồi biến mất. Nó há hàm răng nhọn định cắn đứt cổ họng cô.
 
-**[HÌNH ẢNH — CẢNH CUỐI]**  
-Xa xa trên sườn núi, Kuro dừng lại nhìn xuống thung lũng đã yên bình trở lại, đôi mắt khẽ nheo lại đầy suy tư.
+Đúng một tích tắc trước khi hàm răng khép lại, bóng đổ của vách đá bỗng tối sầm. **KURO** (mũ trùm che kín mặt) lao ngược từ con dốc lên, cắt ngang quỹ đạo của Nyx-Wing! Con quái vật vội rít lên một đợt sóng âm cự ly gần — thân ảnh Kuro trước mặt nó lập tức **vỡ tan thành từng mảnh sương tối bay dạt theo gió** (**Ảo Ảnh Màn Đêm**).
 
-**KURO (lẩm bẩm một mình trong gió):**  
-"Lửa, Thảo, Thủy, rồi lại đến Phong... Tại sao đi đến đâu cũng gặp thiên tai bất thường, và lần nào cũng có cảm giác lạnh lẽo đó? Chuyện gì đang xảy ra với thế giới này vậy..."
+Mắt Nyx-Wing giãn ra vì mất mục tiêu. Từ khoảng tối ngay phía trên cánh trái nó, Kuro hạ xuống, tay phải **rút nửa lưỡi kiếm *Vô Ảnh* đen tuyền**. Một đường chém không tiếng động xẻ toạc chính khoảng không phía trước (**Trảm Không Gian**).
+
+*PHỰT!*
+
+Đôi cánh và thân thể Nyx-Wing tách làm hai nửa rơi xuống vực sâu, tan thành tro đen. Kuro kịp vòng tay đỡ lấy vai Lyra đặt tựa vào vách đá, rồi lùi hai bước biến mất vào con đường dốc đang chìm trong bóng chiều trước khi Raiden kịp chạy tới.
+
+**[HẬU QUẢ]**  
+Gió núi bỗng lặng đi một nhịp. Lyra ôm lấy vai thở dốc, tai vẫn còn ù, mắt mở to nhìn khoảng không tối đen nơi người áo choàng đen vừa đứng.
+
+"Người vừa cứu mình... chính là anh bạn lúc nãy..." — Cô thì thào.
+
+Tối hôm đó, khi hai người đang nghỉ ngơi sau trận phục kích, sứ giả của học giả **Vespa** từ Kinh Đô ghé thăm hỏi và trao hai món quà được chế tác riêng: **một chiếc chuông gió lông vũ cổ đại** cho Lyra (giúp đo hướng gió từ xa) và **một miếng ngọc dẫn lôi đeo cổ** cho Raiden (giúp giảm tê tay sau khi dùng sấm sét). Cả hai vui vẻ nhận lấy và thầm cảm ơn sự chu đáo của vị học giả tốt bụng.
 
 **[HẾT TẬP 4]**

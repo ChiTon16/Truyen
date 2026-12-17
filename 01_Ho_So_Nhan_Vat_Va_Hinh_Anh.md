@@ -17,8 +17,8 @@
 * **Tuổi / Vóc dáng:** ~35 tuổi, cao gầy, dáng vẻ quý tộc/học giả.
 * **Khuôn mặt & Thần thái:** Tóc bạc vuốt gọn, đeo kính một mắt (monocle) bằng vàng, nụ cười nhã nhặn nhưng ánh mắt lạnh lẽo toan tính.
 * **Trang phục:** Áo khoác dài màu tím than viền vàng kiểu học giả hoàng gia, găng tay trắng. Ở trận cuối (hình thái trùm) khoác giáp năng lượng hỗn mang màu tím đen.
-* **Vũ khí:** Không dùng kiếm lúc đầu, mang theo hộp gỗ chứa *Vỏ Kiếm Cộng Hưởng* phát sáng tím.
-* **Prompt tạo hình mẫu:** `anime style, cunning male scholar villain, slicked-back silver hair, golden monocle, polite yet sinister smile, wearing a regal dark purple and gold long coat with white gloves, holding an ornate glowing violet artifact box, dark fantasy`
+* **Vũ khí:** Không dùng kiếm lúc đầu, thường mang theo những **món quà thủ công tinh xảo** (thực chất là vật dẫn thu hút sức mạnh nguyên tố) để tặng riêng cho từng Thánh Kiếm.
+* **Prompt tạo hình mẫu:** `anime style, cunning male scholar villain, slicked-back silver hair, golden monocle, polite warm smile, wearing a regal dark purple and gold long coat with white gloves, holding an ornate gift box, dark fantasy`
 
 ---
 
@@ -92,8 +92,28 @@
 
 ---
 
-## 3. QUY ƯỚC HIỆU ỨNG KHI BỊ VESPA KIỂM SOÁT (QUAN TRỌNG CHO VIDEO)
+## 3. TỔ CHỨC QUÁI VẬT: ADA HỘI (10 QUÁI VẬT TRUNG THÀNH CỦA VESPA)
+*(Ở Phần 1 xuất hiện như tổ chức phản diện bí ẩn chuyên săn Thánh Kiếm để lén **đánh dấu (khắc Dấu Ấn Kiểm Soát)**; về sau mới lộ là thuộc hạ trung thành của Vespa. **5 tên bị giết ở Tập 1–7**, **2 tên bị giết ở Phần 2–3**, chỉ còn **3 tên mạnh nhất** sống sót đến Trận Chiến Cuối Cùng)*
+
+| Số | Tên / Mật Danh | Hình Dạng & Năng Lực Đặc Trưng | Số Phận |
+| :-: | :--- | :--- | :--- |
+| **01** | **Aegis-Rex** *(Top 3 Mạnh Nhất)* | Chiến binh quái vật bọc giáp xương đen cao 3 mét, sức mạnh vật lý áp đảo, cầm cự phủ huyết sắt. | **Sống sót đến trận cuối** |
+| **02** | **Malakor** (Độc Vương) | Quái vật dạng bọ ngựa/thực vật hắc ám, chuyên gieo rắc bào tử độc và ăn mòn sự sống. | Thoát ở Tập 2 (đánh bại Elowen, Kuro đến muộn một nhịp cứu kịp); bị giết ở Phần 2 |
+| **03** | **Abyssal** (Hải Quái Cổ) | Sinh vật nửa người nửa thủy quái với xúc tu thép, điều khiển xoáy nước và áp suất đáy biển. | Bị Nerina & Kael giết (Tập 3) |
+| **04** | **Valkor** (Hỏa Ngục Thú) | Quái thú sói đầu đàn bằng đá dung nham có trí tuệ cao, phun lửa đen thiêu rụi giáp sắt. | Bị Kael giết (Tập 1) |
+| **05** | **Nyx-Wing** (Ác Dực) | Quái vật cánh dơi khổng lồ với tốc độ siêu thanh và tiếng thét sóng âm xé gió. | Bị Kuro giết (Tập 4 — cứu Lyra) |
+| **06** | **Golem-Zero** (Thiết Khối) | Quái vật lõi tinh thể nặng hàng chục tấn, hấp thụ chấn động và tái tạo lớp vỏ đá. | Bị Garrick giết (Tập 5) |
+| **07** | **Cryo-Fang** (Băng Ma) | Sát thủ quái thú hình báo tuyết trắng toát, ẩn thân trong sương lạnh và đóng băng mục tiêu. | Thoát ở Tập 6 (đánh bại Serena, hoàn thành nhiệm vụ rồi bỏ đi); bị giết ở Phần 2/3 |
+| **08** | **Voltaic** (Lôi Linh) | Thực thể quái vật cấu tạo từ sét tím, di chuyển như chớp và làm nhiễu loạn điện từ. | Bị Raiden giết (Tập 4) |
+| **09** | **Mirage** *(Top 3 Mạnh Nhất)* | Quái vật không mặt khoác áo choàng rách, chuyên tạo ảo giác và bóp méo không gian cục bộ. | **Sống sót đến trận cuối** |
+| **10** | **Siphon** *(Top 3 Mạnh Nhất)* | Quái vật mang bộ khung tinh thể trên lưng — chuyên **hút cưỡng bức tàn dư nguyên tố** của 3 thanh kiếm không bị kiểm soát đem về cho Vespa. | **Sống sót đến trận cuối** |
+
+* **Prompt tạo hình chung cho ADA Hội:** `dark fantasy anime monster design, intimidating ancient humanoid beast, obsidian armor scales with glowing dark-crimson and violet veins, terrifying loyal elite minion, ominous shadow aura, cinematic lighting`
+
+---
+
+## 4. QUY ƯỚC HIỆU ỨNG KHI BỊ VESPA KIỂM SOÁT (QUAN TRỌNG CHO VIDEO)
 Để khán giả **nhìn phát biết ngay** nhân vật đang bị điều khiển hay đã tỉnh lại:
-* **Khi bình thường / đã được giải cứu:** Đôi mắt có thần sắc ấm áp, ánh sáng nguyên tố dịu và hài hòa, không có Bảo Vật Cộng Hưởng phát tím.
-* **Khi bị Vespa kiểm soát:** Tròng mắt chuyển màu **tím đen vô hồn**, quanh cổ tay hoặc vỏ kiếm xuất hiện **xiềng xích/vòng sáng màu tím sẫm**, và nguyên tố của họ chuyển sang trạng thái **hung bạo, mất kiểm soát**.
-* **Prompt hậu tố thêm vào khi tạo ảnh bị kiểm soát:** `, soulless dark-purple glowing eyes, dark purple magical chains around wrist and sword scabbard, berserk violent elemental aura, ominous dark atmosphere`
+* **Khi bình thường / đã được giải cứu:** Đôi mắt có thần sắc ấm áp, ánh sáng nguyên tố dịu và hài hòa.
+* **Khi bị Vespa kiểm soát:** Tròng mắt chuyển màu **tím đen vô hồn**, trên vị trí từng bị ADA đánh dấu phát sáng **Dấu Ấn Kiểm Soát màu tím sẫm**, và nguyên tố của họ chuyển sang trạng thái **hung bạo, mất kiểm soát**.
+* **Prompt hậu tố thêm vào khi tạo ảnh bị kiểm soát:** `, soulless dark-purple glowing eyes, glowing dark purple curse mark on skin, berserk violent elemental aura, ominous dark atmosphere`

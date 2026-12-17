@@ -32,3 +32,12 @@
 * **Cảnh sinh hoạt vùng đất:** Nhạc cụ dân gian nhẹ nhàng (sáo, guitar/lute) tạo cảm giác bình yên trước bão.
 * **Cảnh giao chiến với Hộ Vệ / Thánh Kiếm:** Rock giao hưởng (Orchestral Rock) hoặc trống Taiko dồn dập.
 * **Nhạc chủ đề của Kuro (Theme):** Tiếng piano đơn lẻ kết hợp bass trầm sâu — chỉ vang lên khi anh mở băng quấn thanh *Vô Ảnh* hoặc kích hoạt *Nhật Thực*.
+
+---
+
+## 4. Quy Chuẩn Viết Cảnh Chiến Đấu (Combat Writing Rules)
+1. **Tỉ lệ Tổng quát & Đặc tả:** Gom các pha trao đổi liên hoàn thành một nhịp giữ đà; chỉ đặc tả chi tiết (góc chân, độ nghiêng vai, tiếng rít lưỡi kiếm) ở bước ngoặt tạo thương tích, gãy nhịp thở hoặc đổi thế trận.
+2. **Neo không gian & hình học:** Khóa mốc vật lý ngay đầu trận (vách đá, vũng nước, bậc thềm, khoảng cách sải tay). Mọi bước di chuyển phải có điểm tựa và hệ quả.
+3. **Giác quan nặng đô:** Ưu tiên tiếng va chạm, độ rung khớp tay, nhịp thở đứt quãng, mùi kim loại/máu/khói, điểm mù thị giác — hạn chế hô tên chiêu dài dòng.
+4. **Nhịp câu & đối thoại:** Câu ngắn, gắt khi cao trào; kéo giãn nhịp hoặc chen nửa câu thoại ngắn ở khoảng nghỉ đổi thế; hạn chế độc thoại nội tâm dài lúc cận chiến.
+5. **Cấu trúc vi mô:** Mở đầu & lý do $\rightarrow$ Thăm dò & leo thang $\rightarrow$ Cao trào (kèm cái giá phải trả) $\rightarrow$ Hậu quả (im lặng, chấn thương, đổi cán cân).
