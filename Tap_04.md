@@ -78,23 +78,25 @@ Raiden nhìn Kuro thật lâu rồi khẽ cười, không ép hỏi thêm — tr
 ### CẢNH 4: PHỤC KÍCH TRÊN SỐNG NÚI — NYX-WING & VOLTAIC (16:30 – 22:00)
 
 **[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
-Con đường mòn hẹp chạy dọc sống núi Cao Nguyên lúc chiều tà. Bên trái là vực sâu gió rít hun hút, bên phải là vách đá lởm chởm cao dựng đứng. Ngay khi Kuro vừa rẽ khuất xuống con dốc phía dưới, hai luồng áp suất bất thường đồng loạt ập xuống từ tầng mây — **#05 NYX-WING (Ác Dực)** sải cánh dơi đen dài năm mét lao xuống chặn đầu **LYRA**, còn **#08 VOLTAIC (Lôi Linh)** hình người cấu tạo từ sét tím chắn ngang trước mặt **RAIDEN** cách đó mười bước.
+Con đường mòn hẹp chạy dọc sống núi Cao Nguyên lúc chiều tà. Bên trái là vực sâu gió rít hun hút, bên phải là vách đá lởm chởm cao dựng đứng. Ngay khi Kuro vừa rẽ khuất xuống con dốc phía dưới, hai bóng người đồng loạt đáp xuống chặn hai đầu đường mòn:
+* **#05 NYX-WING (Thú nhân dơi):** Dáng người mảnh khảnh, đôi cánh da đen lớn sau lưng, bịt mắt bằng dải vải đen, chặn đầu **LYRA**.
+* **#08 VOLTAIC (Dạng người):** Gã kiếm sĩ gầy gò mặc áo khoác rách, hai cánh tay quấn chằng chịt dây xích đồng, chắn ngang trước mặt **RAIDEN** cách đó mười bước.
 
-**[THĂM DÒ & LEO THANG]**  
-* **Cánh phải (Raiden vs. Voltaic):** Không khí khét lẹt mùi ozone. Voltaic hóa thành chớp tím bật liên tục từ vách đá sang mặt đường, tạo ra những loạt va chạm chớp nhoáng. Tiếng *KENG-KENG-KENG* vang dồn dập như sấm nổ sát tai; tay áo haori của Raiden cháy xém từng mảng, khớp ngón tay tê cứng vì dòng điện ngược.
-* **Cánh trái (Lyra vs. Nyx-Wing):** Lyra vừa tốn sức đua tốc độ, nay lại bị dồn vào thế bất lợi vì vách đá bên phải dội ngược hoàn toàn tiếng thét sóng âm chói tai của Nyx-Wing! Đôi cánh khí lưu của *Zephyr* vỡ tan ngay giữa không trung. Màng nhĩ Lyra ù đặc, một dòng máu mảnh rỉ ra từ khóe tai; tầm nhìn chao đảo khiến cô đập mạnh lưng vào vách đá, trượt ngồi xuống đất.
+**[THĂM DÒ & LEO THANG — LÔI ĐẤU CƯỚP NHỊP THẦN KINH / PHONG ĐẤU SÓNG ÂM TIỀN ĐÌNH]**  
+* **Cánh phải (Raiden vs. Voltaic):** Raiden lao vào chớp nhoáng, kiếm *Fulmen* chạm mạnh vào thanh đoản đao quấn xích đồng của Voltaic (*KENG!*). Ngay khoảnh khắc kim loại chạm nhau, **năng lực *Cướp Nhịp Thần Kinh* của Voltaic kích hoạt** — không phải điện giật, mà là một xung kích làm đảo lộn hoàn toàn tín hiệu não của Raiden! Raiden định bước chân trái né sang phải thì chân phải lại tự bước lùi, suýt hụt xuống mép vực! Khớp tay anh cứng đờ, tay áo rách toạc sau ba nhịp giao tranh chênh vênh.
+* **Cánh trái (Lyra vs. Nyx-Wing):** Nyx-Wing mở miệng phát ra **tần số sóng âm tiền đình** siêu trầm dội ngược từ vách đá bên phải! Không có sát thương vật lý nào, nhưng khả năng giữ thăng bằng của Lyra lập tức sụp đổ — trời đất xoay tròn, màng nhĩ ù đặc rỉ máu, đôi cánh khí lưu *Zephyr* vỡ tan khiến cô đập mạnh lưng vào vách đá trượt ngồi xuống đất.
 
 **[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & ĐÁNH DẤU]**  
-* **Raiden kết liễu Voltaic:** Đọc được nhịp bật thứ tư của Voltaic từ tảng đá nhô ra ở vách núi, Raiden không né nữa — anh chấp nhận hạ vai trái đón một cú sượt sét nóng rát (một **Dấu Ấn Kiểm Soát** màu tím đen lập tức in hằn dưới bả vai!), dùng chân phải đạp nát tảng đá làm điểm tựa rồi vung *Fulmen* cắt đôi lõi điện của Voltaic. Thực thể sét nổ tan thành những tia lửa tím tắt ngấm.
-* **Lyra thất thủ & Kuro cứu nguy:** Cách đó mười bước, Nyx-Wing lao thẳng xuống vách đá như mũi tên đen, móng vuốt sắc lẹm rạch một vệt ngang xương quai xanh của Lyra — **Dấu Ấn Kiểm Soát** lập tức khắc sâu vào da cô rồi biến mất. Nó há hàm răng nhọn định cắn đứt cổ họng cô.
+* **Raiden kết liễu Voltaic:** Nhận ra chiêu trò của đối thủ, Raiden nghiến răng **tự phóng một dòng điện nhỏ từ *Fulmen* chạy qua chính cánh tay mình** để ép hệ thần kinh tỉnh táo trở lại! Anh chấp nhận hạ vai trái đón một cú sượt đoản đao của Voltaic (một **vệt tím đen kỳ lạ** thoáng lóe lên dưới bả vai rồi chìm mất!), dùng chân phải đạp nát tảng đá làm điểm tựa rồi chém đứt phăng sợi xích đồng và kết liễu Voltaic trong một nhát kiếm dứt khoát.
+* **Lyra thất thủ & Kuro cứu nguy:** Cách đó mười bước, Nyx-Wing lao thẳng xuống vách đá, móng tay sắc rạch một vệt ngang xương quai xanh của Lyra — **một chấm sáng tím mờ** thoáng chìm vào da cô rồi biến mất. Hắn giơ tay định bóp nát cổ họng cô.
 
-Đúng một tích tắc trước khi hàm răng khép lại, bóng đổ của vách đá bỗng tối sầm. **KURO** (mũ trùm che kín mặt) lao ngược từ con dốc lên, cắt ngang quỹ đạo của Nyx-Wing! Con quái vật vội rít lên một đợt sóng âm cự ly gần — thân ảnh Kuro trước mặt nó lập tức **vỡ tan thành từng mảnh sương tối bay dạt theo gió** (**Ảo Ảnh Màn Đêm**).
+Đúng một tích tắc trước khi bàn tay khép lại, bóng đổ của vách đá bỗng tối sầm. **KURO** (mũ trùm che kín mặt) lao ngược từ con dốc lên, cắt ngang quỹ đạo của Nyx-Wing! Tên thú nhân dơi vội rít lên một đợt sóng âm cự ly gần — thân ảnh Kuro trước mặt hắn lập tức **vỡ tan thành từng mảnh sương tối bay dạt theo gió** (**Ảo Ảnh Màn Đêm**).
 
-Mắt Nyx-Wing giãn ra vì mất mục tiêu. Từ khoảng tối ngay phía trên cánh trái nó, Kuro hạ xuống, tay phải **rút nửa lưỡi kiếm *Vô Ảnh* đen tuyền**. Một đường chém không tiếng động xẻ toạc chính khoảng không phía trước (**Trảm Không Gian**).
+Tai dơi của Nyx-Wing giật mạnh vì mất phương hướng. Từ khoảng tối ngay phía trên cánh trái hắn, Kuro hạ xuống, tay phải **rút nửa lưỡi kiếm *Vô Ảnh* đen tuyền**. Một đường chém không tiếng động xẻ toạc chính khoảng không phía trước (**Trảm Không Gian**).
 
 *PHỰT!*
 
-Đôi cánh và thân thể Nyx-Wing tách làm hai nửa rơi xuống vực sâu, tan thành tro đen. Kuro kịp vòng tay đỡ lấy vai Lyra đặt tựa vào vách đá, rồi lùi hai bước biến mất vào con đường dốc đang chìm trong bóng chiều trước khi Raiden kịp chạy tới.
+Đôi cánh và thân thể Nyx-Wing đổ gục xuống mép đá, tắt thở. Kuro kịp vòng tay đỡ lấy vai Lyra đặt tựa vào vách đá, rồi lùi hai bước biến mất vào con đường dốc đang chìm trong bóng chiều trước khi Raiden kịp chạy tới.
 
 **[HẬU QUẢ]**  
 Gió núi bỗng lặng đi một nhịp. Lyra ôm lấy vai thở dốc, tai vẫn còn ù, mắt mở to nhìn khoảng không tối đen nơi người áo choàng đen vừa đứng.

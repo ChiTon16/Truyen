@@ -41,3 +41,4 @@
 3. **Giác quan nặng đô:** Ưu tiên tiếng va chạm, độ rung khớp tay, nhịp thở đứt quãng, mùi kim loại/máu/khói, điểm mù thị giác — hạn chế hô tên chiêu dài dòng.
 4. **Nhịp câu & đối thoại:** Câu ngắn, gắt khi cao trào; kéo giãn nhịp hoặc chen nửa câu thoại ngắn ở khoảng nghỉ đổi thế; hạn chế độc thoại nội tâm dài lúc cận chiến.
 5. **Cấu trúc vi mô:** Mở đầu & lý do $\rightarrow$ Thăm dò & leo thang $\rightarrow$ Cao trào (kèm cái giá phải trả) $\rightarrow$ Hậu quả (im lặng, chấn thương, đổi cán cân).
+6. **Quy mô công phá cấp Anime (High-Power Scale):** Thế giới có sức mạnh siêu phàm nên độ bền cơ thể nhân vật rất cao — một cú sút hạ gục Hộ Vệ của Kuro có thể **đá bay xuyên nát 3–4 bức tường/thân cổ thụ** mà chỉ làm họ bất tỉnh (không chết); các đòn của Thánh Kiếm có sức phá hủy cấp khu phố/đồi núi, tạo sóng xung kích xẻ mây, sụp đất cực mãn nhãn.

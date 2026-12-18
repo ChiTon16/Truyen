@@ -47,32 +47,32 @@ Cả hai dừng kiếm đúng khoảnh khắc mũi kiếm chạm nhau tạo ti�
 
 ---
 
-### CẢNH 3: KẺ PHÁ BĨNH LỄ HỘI — HẢI QUÁI ABYSSAL (13:00 – 17:30)
+### CẢNH 3: KẺ PHÁ BĨNH LỄ HỘI — THÚ NHÂN CÁ MẬP ABYSSAL (13:00 – 17:30)
 
 **[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
 Bến tàu đá lát phiến rộng mười sải tay, mặt đá ướt đẫm và trơn trượt sau màn tỉ thí; bên dưới năm bước chân là mặt vịnh đen sẫm, phía sau lưng là dãy cột neo tàu và hàng rào gỗ ngăn hàng nghìn khán giả đang đứng xem.
 
-Tiếng vỗ tay chưa kịp dứt, mặt vịnh cách cầu cảng mười bước đột ngột phồng lên rồi nổ tung cột nước mặn chát. **ABYSSAL (Thành viên số 03 của ADA Hội)** trồi lên — thân hình nửa người nửa hải quái cao hơn bốn mét, sáu chiếc xúc tu bọc vảy thép quất ầm ầm xuống mặt nước, dấu ấn **ADA** sáng mờ giữa trán.
+Tiếng vỗ tay chưa kịp dứt, một **chiếc mỏ neo sắt khổng lồ buộc xích dài** từ trên tháp hải đăng bay vút xuống, cắm phập vỡ nát phiến đá giữa cầu cảng! Theo sợi xích đáp xuống là **ABYSSAL (Thành viên số 03 của ADA Hội)** — một gã **thú nhân cá mập** cao lớn vạm vỡ, làn da xám xanh có vây sắc dọc cẳng tay, mặc quần chiến đấu rách, dấu ấn **ADA** xăm đen trên bả vai.
 
-"Lễ hội vui quá nhỉ? Cho ta gửi một dấu ấn làm quà." — Abyssal gầm vang, quất liền ba xúc tu thép ngang mặt cầu cảng.
+"Lễ hội vui quá nhỉ? Cho ta gửi chút quà mọn nhé." — Abyssal nhếch hàm răng nhọn hoắt, xoay mạnh sợi xích kéo lê chiếc mỏ neo quét ngang mặt cầu cảng!
 
-**[THĂM DÒ & LEO THANG]**  
-3 Hải Vệ lập tức dựng màn nước cao che chắn tuyến khán giả, mũi kích ba chĩa rung bần bật trước áp lực nước tạt. Trên mặt cầu đá trơn, **KAEL** chắn tuyến đầu — liên tiếp đón đỡ ba cú quất ngang nặng như búa tạ. Đế bốt của Kael trượt dài một vệt trắng trên phiến đá ướt, mùi sắt nóng hòa lẫn hơi nước mặn xì lên mù mịt mỗi lần *Ignis* chạm vào vảy thép của Abyssal.
+**[THĂM DÒ & LEO THANG — LỬA & THỦY ĐẤU MỎ NEO HÚT CHÂN KHÔNG]**  
+3 Hải Vệ lập tức dựng màn nước cao che chắn tuyến khán giả. Trên mặt cầu đá trơn, **KAEL** chắn tuyến đầu đón cú vung mỏ neo nặng như búa tạ. *RẦM!* Đế bốt của Kael trượt dài một vệt trắng trên phiến đá ướt — nhưng kỳ lạ thay, ngay nơi đầu mỏ neo đập xuống, **không khí bị hút tụt vào trong tạo thành một vùng áp suất âm** kéo giật cả cơ thể Kael lao chúi về phía trước!
 
-Cùng lúc đó, **NERINA** đạp nhẹ mũi giày lên mặt sóng bên hông, lướt vòng ra điểm mù phía sau Abyssal. Ba đường kiếm *Aqua* gọn gàng chém đứt phăng hai xúc tu phụ ngay sát mặt nước, ép con quái vật phải xoay người lại chịu thế kẹp hai đầu.
+Cùng lúc đó, **NERINA** đạp nhẹ mũi giày lên mặt sóng bên hông, lướt vòng ra điểm mù sau lưng Abyssal. Ba đường kiếm *Aqua* gọn gàng chặt đứt hai mắt xích phụ để phá vùng hút, ép gã thú nhân cá mập phải xoay người chịu thế kẹp hai đầu.
 
 **[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & ĐÁNH DẤU]**  
-Bị dồn thế, Abyssal bất ngờ thả mình chìm sâu rồi **đập vỡ mảng đá ngay dưới chân cầu cảng** nơi Nerina vừa đáp lên! Cột nước xoáy từ dưới lòng vịnh cuốn ngược lên, giật mạnh cổ chân phải khiến cô mất đà nghiêng hẳn sang mép nước. Một xúc tu thép nhọn hoắt lao thẳng tới trước ngực cô trong khoảng cách chưa đầy hai sải tay.
+Bị dồn thế, Abyssal bất ngờ ném thẳng chiếc mỏ neo cắm sâu xuống khe đá ngay dưới chân **Nerina**! Vùng hút chân không lập tức bùng phát dưới gót giày, giật mạnh cổ chân phải khiến cô mất đà nghiêng hẳn về phía gã thú nhân trong khoảng cách chưa đầy hai sải tay. Một sợi **xích máu** phóng ra từ cổ tay Abyssal lao thẳng tới cổ tay cầm kiếm của cô!
 
 "Cúi xuống!" — Kael hét gắt.
 
-Từ trên cột neo đá gãy cách đó ba bước, Kael bật nhảy, dồn toàn bộ sức nặng cơ thể bổ dọc thanh *Ignis* đỏ rực xuống thân xúc tu chính. Hơi nước gặp nhiệt độ cực đại nổ bùng trắng xóa che khuất tầm nhìn!
+Từ trên cột neo đá gãy cách đó ba bước, Kael bật nhảy, dồn toàn bộ sức nặng bổ dọc thanh *Ignis* đỏ rực xuống sợi xích sắt. Nhiệt độ cực đại gặp nước bắn tung tóe tạo ra vụ nổ hơi nước trắng xóa che khuất tầm nhìn!
 
-Trong một tích tắc giữa làn hơi nước đặc quánh, Nerina xoay hông mượn lực kéo của xoáy nước, bàn chân trái đạp thẳng vào mảng đá vỡ làm điểm tựa, lao xuyên qua màn khói trắng và đâm thẳng thanh *Aqua* xuyên tim Abyssal.
+Trong một tích tắc giữa làn hơi nước đặc quánh, Nerina xoay hông mượn lực kéo của vùng hút, bàn chân trái đạp thẳng vào thân mỏ neo làm điểm tựa, lao xuyên qua màn khói trắng và đâm thẳng thanh *Aqua* xuyên tim Abyssal.
 
 *PHẬP!*
 
-Cơ thể Abyssal co giật rồi vỡ tung dưới áp suất hơi nước. Nhưng đúng giây cuối trước khi tan xác, một mảnh vảy thép nhỏ mang **Dấu Ấn Kiểm Soát** từ xúc tu gãy bắn xoẹt qua làn hơi nước, rạch một đường mảnh trên mu bàn tay phải của Nerina. Vết rạch chỉ hơi rát như kim châm rồi biến mất ngay dưới nước biển bắn lên.
+Gã thú nhân cá mập gục xuống, sợi xích tuột khỏi tay. Nhưng đúng giây cuối trước khi tắt thở, một mảnh mắt xích sắc nhọn ánh lên tia sáng tím mờ văng ra từ cú nổ hơi nước, rạch một đường mảnh trên mu bàn tay phải của Nerina. Vết rạch chỉ hơi nhói lạnh như kim châm rồi biến mất ngay dưới nước biển bắn lên.
 
 **[HẬU QUẢ]**  
 Làn hơi nước trắng dần tan. Mặt cầu cảng loang lổ vết cháy và mảnh đá vỡ, im lặng kéo dài hai giây trước khi tiếng reo hò từ bờ kè lại bùng lên. Nerina hạ kiếm, thở nhẹ, đưa tay xoa thoáng mu bàn tay vừa thấy hơi tê rát.
@@ -80,7 +80,7 @@ Làn hơi nước trắng dần tan. Mặt cầu cảng loang lổ vết cháy v
 Buổi tối, tiệc lễ hội vẫn diễn ra ấm cúng. Kael tình cờ nhận ra Kuro (chàng lữ khách cứu bé gái ở Lò Rèn) ngồi ở bàn góc quán nên kéo anh qua uống một ly cùng Nerina và 3 Hải Vệ.
 
 **KAEL (cười xòa, vỗ vai Kuro):**  
-"Lũ quái vật mang dấu ấn ADA dạo này lộng hành quá — từ chỗ tôi sang tận đây! À Nerina, cô có nghe tin gì về **người giữ Thánh Kiếm Bóng Đêm** không?"
+"Bọn chiến binh mang dấu ấn ADA dạo này lộng hành quá — từ chỗ tôi sang tận đây! À Nerina, cô có nghe tin gì về **người giữ Thánh Kiếm Bóng Đêm** không?"
 
 **NERINA (ánh mắt nghiêm túc hơn một chút):**  
 "Tôi chưa từng gặp mặt, chỉ nghe ngài Aurelius nhắc qua một lần. Dân ngoài cứ đồn Bóng Đêm yếu nhất... nhưng một Thánh Kiếm đã tồn tại hàng trăm năm thì **làm sao có chuyện yếu được**."

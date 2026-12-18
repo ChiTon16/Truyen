@@ -44,35 +44,39 @@ Kuro ngồi bên ngoài hành lang nghe thấy, khẽ mỉm cười nể phục 
 
 ---
 
-### CẢNH 4: THIẾT KHỐI GOLEM-ZERO — TRẬN ĐẤU NẶNG ĐÔ TRƯỚC CỬA HẦM (13:30 – 18:30)
+### CẢNH 4: NGƯỜI CƠ KHÍ GOLEM-ZERO — SÓNG RUNG PHÂN RÃ TRƯỚC CỬA HẦM (13:30 – 18:30)
 
 **[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
-Quảng trường cửa Hầm Mỏ Số 3 lát đá tảng xám, chạy ngang ở giữa là hai đường ray sắt chở quặng. Cách sau lưng **GARRICK** đúng năm bước là đội hình tường khiên của **4 Thạch Vệ** đang che chắn cho gần ba chục thợ mỏ chưa kịp chạy xuống dốc. Phía bên phải là vách đá dựng đứng, đất rung bần bật vì dư chấn.
+Quảng trường cửa Hầm Mỏ Số 3 lát đá tảng xám, chạy ngang ở giữa là hai đường ray sắt chở quặng. Cách sau lưng **GARRICK** đúng năm bước là đội hình tường khiên của **4 Thạch Vệ** đang che chắn cho gần ba chục thợ mỏ chưa kịp chạy xuống dốc. Phía bên phải là vách đá dựng đứng.
 
-Cửa hầm nổ tung. Giữa màn bụi mù mịt, **#06 GOLEM-ZERO (Thành viên ADA Hội)** nặng hàng chục tấn lù lù bước ra — thân hình ghép từ đá đen và lõi tinh thể tím rực, dấu ấn **ADA** khắc sâu trên tấm ngực đá.
+Cửa hầm vỡ toác thành từng mảng vụn mịn như cát. Giữa màn bụi bước ra **#06 GOLEM-ZERO (Thành viên ADA Hội)** — một **người đàn ông cơ khí cải tạo** cao hai mét, nửa thân trên ghép từ hợp kim cổ đại xám lạnh, hai cánh tay gắn các vòng tụ rung động phát ra tiếng *VO VE* trầm đục chói tai, dấu ấn **ADA** khắc trên cổ áo thép.
 
-**[THĂM DÒ & LEO THANG]**  
-Golem-Zero không nói một lời, giáng thẳng hai nắm đấm khổng lồ xuống mặt đường ray. Hai thanh sắt cong vẹo bật tung lên trời; sóng xung kích hất bụi đá bay rát mặt, làm nhóm thợ mỏ phía sau loạng choạng. 4 Thạch Vệ đồng loạt cắm đại khiên xuống đất, dựng bức tường thạch anh hứng trọn đợt đá văng, cánh tay tê dại nhưng hàng ngũ không hề xê dịch.
+**[THĂM DÒ & LEO THANG — NHAM ĐẤU SÓNG RUNG PHÂN RÃ]**  
+Golem-Zero không dùng sức mạnh đá hay đất — hắn chỉ khẽ đặt lòng bàn tay thép lên mặt đường ray sắt.
 
-Garrick bước lên chắn trước đường ray, vung cự kiếm *Terra* đón trực diện loạt đấm nặng như núi đè của Golem-Zero. Ba nhịp va chạm liên tiếp vang lên như tiếng búa rèn đập vào vách núi (*RẦM — RẦM — RẦM!*). Mùi đá vỡ khét lẹt xộc vào mũi; đôi bốt sắt của Garrick lún sâu xuống mặt đá gần nửa gang tay, khớp vai rung bần bật. Mỗi vết nứt ông chém ra trên cánh tay Golem-Zero đều lập tức hút lực chấn động rồi tự vá lại bằng lớp đá mới dày hơn.
+*VÈÈÈÈ!*
 
-"Càng đánh mạnh... nó càng hút lực." — Garrick thở hắt ra một hơi nặng, mồ hôi chảy ròng qua bộ râu quai nón.
+Một luồng **Sóng Rung Phân Rã tần số cao** chạy dọc đường ray! Hai thanh sắt dày đặc lập tức rã ra thành bột gỉ, và hàng rào đá do 4 Thạch Vệ vừa dựng lên cũng rạn nứt *răng rắc* rồi đổ sụp thành cát mịn chỉ sau hai giây!
 
-**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & MIỄN NHIỄM DẤU ẤN]**  
-Ở cú đấm thứ tư của Golem-Zero giáng thẳng từ trên đầu xuống, Garrick không giơ kiếm đỡ nữa. Ông trượt nửa bước sang trái, chấp nhận để luồng gió đá sượt rách giáp vai, rồi **cắm phập mũi cự kiếm *Terra* thẳng xuống khe giữa hai đường ray sắt**.
+Garrick bước lên chắn trước đoàn thợ mỏ, vung cự kiếm *Terra* đón trực diện loạt đấm rung động của Golem-Zero. Ba nhịp va chạm liên tiếp vang lên không phải tiếng đập nặng mà là tiếng *RÍT* chói tai khiến răng hàm Garrick ê buốt! Mùi đá vỡ khét lẹt xộc vào mũi; mỗi cú chạm vào vòng tụ rung động đều làm mặt lưỡi kiếm đá của *Terra* bong từng mảng bụi nhỏ, khớp vai ông tê dại.
 
-Gân cổ tay Garrick nổi cuộn. Dòng năng lượng cam rực từ *Terra* chạy ngược xuống lòng đất, đảo lộn hoàn toàn kết cấu đá ngay dưới hai bàn chân của Golem-Zero! Hai ống chân đá nặng hàng tấn của con quái vật bỗng mềm nhũn ra như bùn lỏng, khiến cả khối thân khổng lồ của nó mất trụ đổ chúi về phía trước.
+"Sóng rung phá kết cấu... Đá cứng mấy cũng bị rã thành cát!" — Garrick thở hắt ra, mồ hôi chảy ròng qua bộ râu quai nón.
 
-Garrick rút mạnh *Terra*, xoay trọn hông lấy đà, vung một đường ngang dứt khoát bổ thẳng vào khe hở giữa lồng ngực Golem-Zero.
+**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT]**  
+Ở cú đấm thứ tư của Golem-Zero giáng thẳng tới ngực, Garrick hiểu không thể lấy đá cứng chọi thẳng sóng rung. Ông trượt nửa bước sang trái, chấp nhận để luồng gió rung sượt rách giáp vai, rồi **cắm phập mũi cự kiếm *Terra* xuống đất — biến nền đá cứng dưới chân Golem-Zero thành bùn cát mềm nhũn**!
+
+Sóng rung chỉ truyền mạnh qua vật rắn; rơi vào lớp cát lún mềm, toàn bộ lực rung từ hai chân Golem-Zero lập tức bị triệt tiêu, khiến gã người cơ khí khựng lại, chìm tới đầu gối không kịp rút chân!
+
+Garrick rút mạnh *Terra*, xoay trọn hông lấy đà, vung một đường ngang dứt khoát bổ nát bộ tụ rung động giữa lồng ngực Golem-Zero!
 
 *CHOANG!*
 
-Lõi tinh thể vỡ tan tành! Nhưng đúng giây cuối trước khi hóa thành đống cát, một luồng **bụi Đánh Dấu tím đen** bắn thẳng vào ngực Garrick ở cự ly chưa đầy một sải tay! Garrick nín thở, gồng toàn lực phủ lên da một lớp **giáp thạch anh tự nhiên** đặc quánh.
+Lõi hợp kim nổ tung! Nhưng đúng giây cuối trước khi gục xuống, cánh tay thép của Golem-Zero vẫn kịp bắn ra một làn **bụi ánh tím kỳ dị** ở cự ly chưa đầy một sải tay! Garrick nín thở, gồng toàn lực phủ lên da một lớp **giáp thạch anh đặc quánh**.
 
-*XÈO!* Làn bụi tím rít lên trên lớp thạch anh, cố bám vào nhưng không thể xuyên qua nổi lớp đá dày đặc và ý chí cứng cỏi của ông, rồi tự tan biến theo gió núi. (Ở tuyến sau, Kuro cũng vừa tung cú song phi hất văng hai tảng đá lở khỏi đường rút lui của nhóm thợ mỏ cuối cùng.)
+*XÈO!* Làn bụi tím rít lên trên lớp thạch anh, cố bám vào nhưng không thể xuyên qua nổi lớp đá dày đặc của ông, rồi tự tan biến theo gió núi. (Ở tuyến sau, Kuro cũng vừa tung cú song phi hất văng hai tảng đá lở khỏi đường rút lui của nhóm thợ mỏ cuối cùng.)
 
 **[HẬU QUẢ]**  
-Bụi đá từ từ lắng xuống. Quảng trường hầm mỏ im ắng, chỉ còn tiếng thở nặng nhọc của Garrick và đống cát đá xám xịt còn lại của Golem-Zero. Ông phủi lớp bụi thạch anh trên ngực, không hề biết mình vừa thoát khỏi cái bẫy nguy hiểm nhất của ADA Hội.
+Bụi đá từ từ lắng xuống. Quảng trường hầm mỏ im ắng, chỉ còn tiếng thở nặng nhọc của Garrick và bộ khung hợp kim bất động của Golem-Zero. Ông phủi lớp bụi thạch anh trên ngực, khẽ nhíu mày trước thứ bụi tím kỳ lạ vừa rồi.
 
 ---
 

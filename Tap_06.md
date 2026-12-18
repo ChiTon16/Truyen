@@ -62,41 +62,53 @@ Lũ trẻ cười vang rộn rã. Kuro đứng tựa hiên gỗ nhìn khung cả
 
 ---
 
-### CẢNH 4: BĂNG MA CRYO-FANG — TRẬN PHỤC KÍCH TRONG SÂN TUYẾT (17:30 – 22:00)
+### CẢNH 4: NỮ SÁT THỦ CRYO-FANG — MÀN TRUY SÁT VẾT CẮT TRỄ TRONG SÂN TUYẾT (17:30 – 22:00)
 
 **[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
-Sân trước Cô Nhi Viện Ánh Tuyết phủ tuyết dày, ở giữa là tòa Cung Điện Băng Tinh vừa dựng lúc sáng. Cách sau lưng **SERENA** đúng bốn bước là bậc thềm gỗ đóng băng trơn trượt dẫn vào cửa chính — nơi một bé trai vừa trượt chân ngã ngồi xuống thềm. Gió tuyết chiều muộn bất ngờ nổi lên dày đặc, cắt tầm nhìn xuống chưa đầy ba sải tay.
+Sân trước Cô Nhi Viện Ánh Tuyết phủ tuyết dày, chính giữa là tòa **Cung Điện Băng Tinh** cao chục mét với nhiều hành lang vòm và cột băng phản chiếu ánh sáng mờ ảo. Cách sau lưng **SERENA** đúng bốn bước là bậc thềm gỗ đóng băng trơn trượt dẫn vào cửa chính — nơi một bé trai vừa trượt chân ngã ngồi xuống thềm. Gió tuyết chiều muộn bất ngờ nổi lên dày đặc, cắt tầm nhìn xuống chưa đầy ba sải tay.
 
-Một tiếng *sột soạt* quá nhẹ trên nền tuyết. **#07 CRYO-FANG (Băng Ma — Thành viên ADA Hội)** — con báo tuyết trắng toát mang dấu ấn **ADA** sau gáy — gần như tàng hình hoàn toàn giữa màn tuyết trắng, chỉ để lộ hai vệt mắt lạnh lẽo lao thẳng vào sân!
+Không tiếng bước chân, không hơi thở, không một tia sát khí. Từ sau cột băng bên phải, **#07 CRYO-FANG (Thành viên ADA Hội)** lướt ra — nữ thú nhân báo mảnh mai, đôi tai báo trắng ẩn dưới mũ trùm, tay cầm **song đoản kiếm xương** cong nhẹ, dấu ấn **ADA** xăm dưới cổ.
 
-**[THĂM DÒ & LEO THANG]**  
-2 Tuyết Vệ lập tức lao ra đánh chặn, song đoản đao va chạm liên hoàn với móng vuốt của Cryo-Fang tạo ra những tia sáng lạnh lẽo (*KENG — KENG!*). Nhưng tốc độ của thành viên ADA vượt xa họ một bậc: chỉ sau ba nhịp trao đổi, cả hai Tuyết Vệ đều bị quất văng đập mạnh vào cột băng của tòa lâu đài, tuyết mù bay vào mắt không kịp trở tay.
+**[GIAI ĐOẠN 1: PHÁ VỠ ĐỘI HÌNH 2 TUYẾT VỆ BẰNG "VẾT CẮT TRỄ 3 GIÂY"]**  
+Hai Tuyết Vệ lập tức lao vào kẹp hai cánh, vung song đoản đao băng chém chéo. Cryo-Fang không hề đỡ — ả chỉ xoay vai luồn qua giữa hai người như làn gió, hai lưỡi đoản kiếm xương lướt sát qua áo giáp họ nhẹ bẫng, **không để lại bất kỳ vết xước hay tiếng va chạm nào**.
 
-Serena rút *Glacies*, liên tiếp vung hai đường kiếm ngang tạo hàng rào gai băng khóa chặt lối vào giữa sân. Cryo-Fang không hề đối đầu trực diện với sức mạnh áp đảo của *Glacies* — nó trượt bụng sát mặt sân băng trơn nhẵn, lợi dụng chính độ trơn do Serena tạo ra để luồn xuống dưới tầm kiếm của cô, **nhắm thẳng vào đứa bé đang ngồi trên bậc thềm gỗ**!
+Tuyết Vệ 1 và 2 tưởng mình đã né trọn, đồng loạt xoay chân tung cú đâm phản công vào lưng ả. Nhưng đúng **nhịp thứ ba** sau khoảnh khắc lướt qua:
 
-**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & ĐÁNH DẤU]**  
+*XOẸT — XOẸT!*
+
+Không khí quanh giáp tay và bắp chân của cả hai Tuyết Vệ bỗng tách làm đôi! Hai vệt cắt sâu đồng loạt bật máu đỏ tươi, khiến cả hai mất trụ gục thẳng xuống chân cột băng trong cơn sốc tột độ — **lưỡi kiếm của Cryo-Fang không cắt ngay lập tức, mà lưu vết chém vào không khí rồi bùng phát trễ đúng 3 giây!**
+
+**[GIAI ĐOẠN 2: SERENA PHẢN ĐÒN & SẬP BẪY BẬC THỀM]**  
+Serena lập tức rút *Glacies*, cắm mũi kiếm xuống mặt sân tuyết. Một vòng tròn hàn khí bùng nổ — **hàng chục lưỡi giáo băng sắc nhọn mọc xiên lên từ mặt đất** theo hình quạt rộng tám sải tay, ép Cryo-Fang phải nhảy bật lên đỉnh vòm Cung Điện Băng Tinh!
+
+Từ trên cao, Serena vung tiếp một nhát chém ngang kéo theo **lốc tinh thể băng** cắt nát hai cột trụ đỡ của tòa lâu đài băng, biến cả vòm băng thành hàng trăm mảnh gương sắc nhọn rơi xuống vây kín Cryo-Fang. Nhưng trong tích tắc tuyết mù cuộn lên, Cryo-Fang kích hoạt **Xóa Dấu Vết**: toàn bộ mùi hương, nhiệt cơ thể và tiếng va chạm trên băng đều biến mất.
+
+Ả không đánh vào Serena — ả đạp nhẹ từ mảnh băng rơi, lao thẳng về phía **đứa bé đang ngồi trên bậc thềm gỗ**!
+
 "Không được!" — Serena hét gắt.
 
-Cô buộc phải bỏ hoàn toàn thế thủ, lao ngang thân mình chắn trước bậc thềm gỗ. Đế giày cô trượt mạnh trên lớp băng mỏng ở mép thềm, cả người mất thăng bằng đổ nghiêng sang trái.
+Cô bỏ hoàn toàn thế thủ, lao ngang thân mình chắn trước bậc thềm. Khi Cryo-Fang lao tới cách một sải tay, Serena vung *Glacies* gạt mạnh lưỡi đoản kiếm phải của ả (*KENG!*), mũi kiếm băng tiện đà chém rách một vệt dài trên ống tay áo Cryo-Fang. Serena thở phào tưởng mình đã đỡ trọn — nhưng **ba giây trước, khi vừa lướt qua cạnh cột băng gần thềm, lưỡi đoản kiếm trái của Cryo-Fang đã vung một đường cắt trễ ngang khoảng không ngay trước bậc thềm!**
 
-*XOẸT!*
+Đúng nhịp thứ ba: *XOẸT!*
 
-Móng vuốt sắc lẹm của Cryo-Fang rạch một đường sâu ngang bả vai phải của Serena. Máu đỏ tươi bắn lên nền tuyết trắng; cảm giác lạnh buốt khác hẳn hơi lạnh băng tuyết xộc thẳng vào xương — **Dấu Ấn Kiểm Soát** màu tím sẫm lập tức khắc gọn lên vai cô rồi ẩn đi dưới lớp máu! Cổ tay phải Serena tê liệt, thanh *Glacies* rơi cắm xuống tuyết cách cô một bước.
+Một vết cắt sâu bất ngờ rạch toạc bả vai phải của Serena giữa không trung! Máu đỏ tươi bắn lên nền tuyết trắng; cảm giác lạnh buốt kỳ dị xộc thẳng vào xương — **một vệt sáng tím mờ** thoáng lóe lên nơi miệng vết thương rồi lập tức chìm sâu dưới lớp máu! Cổ tay phải Serena tê liệt, thanh *Glacies* rơi cắm xuống tuyết cách cô một bước.
 
-**[BƯỚC NGOẶT — KURO CỨU NGUY & CRYO-FANG RÚT LUI]**  
-Cryo-Fang thu chân sau bật mạnh, hàm răng nanh lao thẳng vào cổ họng Serena. Đúng tích tắc đó, bóng đổ xanh thẫm của Cung Điện Băng Tinh ngay bên cạnh bậc thềm bỗng kéo dài bất thường.
+**[GIAI ĐOẠN 3: KURO ĐỐI ĐẦU CRYO-FANG — BÓNG TỐI VS. VẾT CẮT TRỄ]**  
+Cryo-Fang xoay cổ tay vung song đoản kiếm xương hướng thẳng vào cổ họng Serena. Đúng tích tắc đó, bóng đổ xanh thẫm của Cung Điện Băng Tinh ngay bên cạnh bậc thềm bỗng kéo dài bất thường.
 
-**KURO** (quay lại ngay khi nghe tiếng va chạm nhưng vẫn muộn một nhịp sau cú cào) bước chắn ngay trước mặt Serena. Hàm răng của Cryo-Fang ngoạm thẳng vào vai áo choàng đen — nhưng không hề có tiếng thịt rách! Cơ thể Kuro trước mắt nó **tan rã thành hàng trăm mảnh sương đen bay dạt vào màn tuyết** (**Ảo Ảnh Màn Đêm**).
+**KURO** (vừa chạy ngược về ngay khi nghe tiếng băng vỡ nhưng muộn một nhịp) bước chắn ngay trước mặt Serena. Song đoản kiếm của Cryo-Fang chém xuyên qua vai áo choàng đen — *XOẸT!* — nhưng không hề có máu hay vết cắt trễ nào bùng phát. Cơ thể Kuro trước mắt ả **tan rã thành hàng trăm mảnh sương đen bay dạt vào màn tuyết** (**Ảo Ảnh Màn Đêm**).
 
-Cryo-Fang khựng lại giữa không trung vì hụt đà. Từ điểm mù bên sườn phải nó, gót bốt của Kuro đã tới — một cú đá ngang sắc gọn giáng thẳng vào mạng sườn con quái thú!
+Tai báo của Cryo-Fang giật mạnh! Ả lập tức nhảy lùi hai bước, vung liên tiếp **sáu đường kiếm đan chéo hình lưới** vào khoảng không trước mặt để dựng một bức tường **Vết Cắt Trễ** chết người — chỉ cần Kuro bước vào trong 3 giây tới là sẽ bị xé nát!
 
-*BỐP!*
+Kuro xuất hiện ngay bên sườn phải ả, nhưng anh **không lao thẳng vào lưới kiếm** — anh tinh ý nhận ra khoảng không trước mặt Cryo-Fang đang rung nhẹ một cách bất thường! Kuro đạp mạnh vào vách băng bên cạnh lấy đà, **nhảy vọt qua đỉnh đầu ả** đúng khoảnh khắc lưới Vết Cắt Trễ phía dưới nổ tung (*XOẸT-XOẸT-XOẸT!*), chém nát vụn cả bậc thềm gỗ thành dăm vụn!
 
-Cryo-Fang trượt dài hơn bốn mét trên nền tuyết, cày tung lớp băng mỏng rồi bật dậy gọn gàng. Nó liếc nhanh vết máu nơi **Dấu Ấn** đã in xong trên vai Serena, rồi nhìn ánh mắt điềm tĩnh đến rợn người của chàng trai áo choàng đen.
+Còn đang trên không, Kuro xoay người tung **cú đá quét vòng từ trên xuống** ép thẳng vào thái dương Cryo-Fang! Ả vội giơ chéo song đoản kiếm xương đỡ — *BỐP!* — lực đá nặng như chùy sắt đánh ả văng trượt dài hơn năm mét trên nền sân băng, lưng đập mạnh vào tường đá rào ngoài, khóe miệng rỉ máu tươi!
 
-"Đánh dấu xong rồi... Không cần tốn sức ở đây." — Cryo-Fang gầm nhỏ trong cổ họng, rồi lập tức hòa thân vào cơn gió tuyết, **biến mất không dấu vết**.
+**[HẬU QUẢ & RÚT LUI]**  
+Cryo-Fang gượng chống kiếm đứng dậy, hơi thở gấp gáp. Nhìn chàng trai áo choàng đen vẫn đứng thản nhiên giữa sân tuyết mà **thậm chí chưa thèm rút thanh kiếm sau lưng ra**, sống lưng nữ sát thủ lạnh toát.
 
-**[HẬU QUẢ]**  
-Gió tuyết dịu lại. Khoảng sân trở về sự im lặng nặng nề, chỉ còn tiếng nức nở của đứa bé và hơi thở đứt quãng của Serena. Kuro không đuổi theo vì phải đỡ cô đang mất máu, giao lại cho 2 Tuyết Vệ rồi lặng lẽ rời đi. Tối đó, sứ giả của học giả Vespa ghé Cô Nhi Viện tặng thuốc sưởi ấm cho lũ trẻ cùng **một chiếc trâm cài áo lông tuyết khảm lam ngọc** dành riêng cho Serena — cô cảm kích cài nó lên áo choàng, thấy ấm lòng khi giữa lúc **Đại Nguyên Soái Malrik** đang siết chặt kiểm soát ở Kinh Đô vẫn còn người quan tâm đến lũ trẻ vùng tuyết.
+"Đọc được cả Vết Cắt Trễ chỉ sau một lần nhìn... tên này không phải người thường." — Cryo-Fang liếc nhanh vết máu trên vai Serena, biết mục tiêu của mình đã xong. Ả lập tức tung một nhát chém trễ cuối cùng vào cột băng ngay trên đầu đứa bé để ghìm chân Kuro, rồi kích hoạt **Xóa Dấu Vết**, hòa mình vào cơn gió tuyết dày đặc rút lui biến mất.
+
+Kuro xoay người tung cú đá hất văng tảng băng rơi trước khi nó chạm xuống bậc thềm. Khoảng sân trở về sự im lặng nặng nề. Anh đỡ Serena đang mất máu giao cho 2 Tuyết Vệ rồi lặng lẽ rời đi. Tối đó, sứ giả của học giả Vespa ghé Cô Nhi Viện tặng thuốc sưởi ấm cho lũ trẻ cùng **một chiếc trâm cài áo lông tuyết khảm lam ngọc** dành riêng cho Serena — cô cảm kích cài nó lên áo choàng, thấy ấm lòng khi giữa lúc **Đại Nguyên Soái Malrik** đang siết chặt kiểm soát ở Kinh Đô vẫn còn người quan tâm đến lũ trẻ vùng tuyết.
 
 **[HẾT TẬP 6]**

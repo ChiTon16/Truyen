@@ -92,23 +92,23 @@
 
 ---
 
-## 3. TỔ CHỨC QUÁI VẬT: ADA HỘI (10 QUÁI VẬT TRUNG THÀNH CỦA VESPA)
-*(Ở Phần 1 xuất hiện như tổ chức phản diện bí ẩn chuyên săn Thánh Kiếm để lén **đánh dấu (khắc Dấu Ấn Kiểm Soát)**; về sau mới lộ là thuộc hạ trung thành của Vespa. **5 tên bị giết ở Tập 1–7**, **2 tên bị giết ở Phần 2–3**, chỉ còn **3 tên mạnh nhất** sống sót đến Trận Chiến Cuối Cùng)*
+## 3. TỔ CHỨC ADA HỘI (10 CHIẾN BINH DẠNG NGƯỜI & THÚ NHÂN CỦA VESPA)
+*(Toàn bộ thành viên đều ở **dạng người hoặc thú nhân** và sở hữu **năng lực dị biến độc bản không trùng lặp với 12 nguyên tố Thánh Kiếm**. **5 tên bị giết ở Tập 1–7**, **2 tên bị giết ở Phần 2–3**, chỉ còn **3 tên mạnh nhất** sống sót đến Trận Chiến Cuối Cùng)*
 
-| Số | Tên / Mật Danh | Hình Dạng & Năng Lực Đặc Trưng | Số Phận |
-| :-: | :--- | :--- | :--- |
-| **01** | **Aegis-Rex** *(Top 3 Mạnh Nhất)* | Chiến binh quái vật bọc giáp xương đen cao 3 mét, sức mạnh vật lý áp đảo, cầm cự phủ huyết sắt. | **Sống sót đến trận cuối** |
-| **02** | **Malakor** (Độc Vương) | Quái vật dạng bọ ngựa/thực vật hắc ám, chuyên gieo rắc bào tử độc và ăn mòn sự sống. | Thoát ở Tập 2 (đánh bại Elowen, Kuro đến muộn một nhịp cứu kịp); bị giết ở Phần 2 |
-| **03** | **Abyssal** (Hải Quái Cổ) | Sinh vật nửa người nửa thủy quái với xúc tu thép, điều khiển xoáy nước và áp suất đáy biển. | Bị Nerina & Kael giết (Tập 3) |
-| **04** | **Valkor** (Hỏa Ngục Thú) | Quái thú sói đầu đàn bằng đá dung nham có trí tuệ cao, phun lửa đen thiêu rụi giáp sắt. | Bị Kael giết (Tập 1) |
-| **05** | **Nyx-Wing** (Ác Dực) | Quái vật cánh dơi khổng lồ với tốc độ siêu thanh và tiếng thét sóng âm xé gió. | Bị Kuro giết (Tập 4 — cứu Lyra) |
-| **06** | **Golem-Zero** (Thiết Khối) | Quái vật lõi tinh thể nặng hàng chục tấn, hấp thụ chấn động và tái tạo lớp vỏ đá. | Bị Garrick giết (Tập 5) |
-| **07** | **Cryo-Fang** (Băng Ma) | Sát thủ quái thú hình báo tuyết trắng toát, ẩn thân trong sương lạnh và đóng băng mục tiêu. | Thoát ở Tập 6 (đánh bại Serena, hoàn thành nhiệm vụ rồi bỏ đi); bị giết ở Phần 2/3 |
-| **08** | **Voltaic** (Lôi Linh) | Thực thể quái vật cấu tạo từ sét tím, di chuyển như chớp và làm nhiễu loạn điện từ. | Bị Raiden giết (Tập 4) |
-| **09** | **Mirage** *(Top 3 Mạnh Nhất)* | Quái vật không mặt khoác áo choàng rách, chuyên tạo ảo giác và bóp méo không gian cục bộ. | **Sống sót đến trận cuối** |
-| **10** | **Siphon** *(Top 3 Mạnh Nhất)* | Quái vật mang bộ khung tinh thể trên lưng — chuyên **hút cưỡng bức tàn dư nguyên tố** của 3 thanh kiếm không bị kiểm soát đem về cho Vespa. | **Sống sót đến trận cuối** |
+| Số | Tên / Mật Danh | Ngoại Hình (Người / Thú Nhân) | Năng Lực Độc Bản (Không trùng 12 nguyên tố) | Số Phận |
+| :-: | :--- | :--- | :--- | :--- |
+| **01** | **Aegis-Rex** *(Top 3)* | Dạng người — Chiến binh khổng lồ cao 2m2, giáp xương đen, cầm cự phủ | **Phản Lực Tuyệt Đối:** Hấp thụ động năng của mọi đòn đánh vào cơ thể rồi phóng ngược lại gấp đôi. | **Sống sót đến trận cuối** |
+| **02** | **Malakor** | Thú nhân bọ ngựa (dáng người mảnh, mặt nạ giáp xương, đôi tay sắc như đao) | **Tơ Ký Sinh:** Phóng sợi tơ trong suốt siêu bén cắt vật thể và hút cạn thể lực mục tiêu. | Thoát ở Tập 2 (Kuro tới cứu Elowen); bị giết ở Phần 2 |
+| **03** | **Abyssal** | Thú nhân cá mập (dạng người cao lớn, vảy xanh đen, cầm mỏ neo xích) | **Mỏ Neo Hút Chân Không:** Tạo vùng kéo tụt áp suất âm và xích khóa cứng cử động đối thủ. | Bị Nerina & Kael giết (Tập 3) |
+| **04** | **Valkor** | Thú nhân sói (dạng người vạm vỡ, áo choàng rách, găng vuốt sắt) | **Huyết Cuồng:** Càng chịu thương tích hoặc nhiệt độ cao, nhịp tim càng tăng vọt đẩy sức mạnh và tốc độ lên mức phi lý. | Bị Kael giết (Tập 1) |
+| **05** | **Nyx-Wing** | Thú nhân dơi (dáng người mảnh, cánh da đen sau lưng, bịt mắt) | **Sóng Âm Tiền Đình:** Phóng tần số âm thanh phá vỡ hoàn toàn khả năng giữ thăng bằng và phương hướng. | Bị Kuro giết (Tập 4 — cứu Lyra) |
+| **06** | **Golem-Zero** | Dạng người cơ khí (cơ thể ghép từ hợp kim cổ đại không rõ nguồn gốc) | **Sóng Rung Phân Rã:** Biến lực tác động thành rung động tần số cao làm rã vụn cấu trúc vật chất (kể cả đá cứng). | Bị Garrick giết (Tập 5) |
+| **07** | **Cryo-Fang** | Thú nhân báo (nữ sát thủ mảnh mai, tai báo trắng, song đoản kiếm xương) | **Xóa Dấu Vết & Vết Cắt Trễ:** Xóa sạch tiếng động/sát khí; nhát chém bùng phát thương tích **trễ 3 giây** sau khi lưỡi kiếm đi qua. | Thoát ở Tập 6 (Kuro tới cứu Serena); bị giết ở Phần 2/3 |
+| **08** | **Voltaic** | Dạng người (kiếm sĩ gầy gò, áo khoác rách, quấn xích đồng quanh tay) | **Cướp Nhịp Thần Kinh:** Mỗi lần chạm vũ khí sẽ truyền xung kích làm loạn tín hiệu điều khiển tay chân của đối thủ. | Bị Raiden giết (Tập 4) |
+| **09** | **Mirage** *(Top 3)* | Dạng người — Kẻ không mặt mặc áo choàng quý tộc rách, cầm gậy chỉ huy | **Đảo Ngược Ngũ Quan:** Bóp méo hoàn toàn 5 giác quan đối thủ (trên thành dưới, trái thành phải, đau thành tê). | **Sống sót đến trận cuối** |
+| **10** | **Siphon** *(Top 3)* | Dạng người — Gã gầy cao đeo bộ khung lồng tinh thể sau lưng | **Chiếm Đoạt Dư Chấn:** Hút cưỡng bức tàn dư năng lượng từ chiến trường của 3 thanh kiếm không bị kiểm soát nạp cho Vespa. | **Sống sót đến trận cuối** |
 
-* **Prompt tạo hình chung cho ADA Hội:** `dark fantasy anime monster design, intimidating ancient humanoid beast, obsidian armor scales with glowing dark-crimson and violet veins, terrifying loyal elite minion, ominous shadow aura, cinematic lighting`
+* **Prompt tạo hình chung cho ADA Hội:** `dark fantasy anime character design, menacing humanoid or demi-human elite warrior, sleek dark tactical attire with obsidian accents and subtle ADA emblem, unique non-elemental cursed weapon, intimidating aura, cinematic lighting`
 
 ---
 

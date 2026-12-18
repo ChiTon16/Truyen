@@ -40,46 +40,66 @@ Một đêm trăng tròn, khi cô bé gục xuống vì kiệt sức bên gốc 
 
 ---
 
-### CẢNH 3: ĐỘC VƯƠNG MALAKOR — ELOWEN THẤT THỦ & CÚ ĐÁ TRONG BÓNG RÂM (10:00 – 16:30)
+### CẢNH 3: MALAKOR & MẠNG TƠ KÝ SINH — CUỘC CHIẾN SINH TỬ BÌA RỪNG (10:00 – 17:30)
 
 **[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
-Bìa Đông Rừng Ngàn Năm. Mặt đất bùn ẩm ướt sau cơn sương chiều, chằng chịt rễ cây cổ thụ nổi gồ ghề. Cách sau lưng **ELOWEN** đúng ba sải tay là hàng rào gỗ thấp của trạm y tế — nơi hơn chục người dân vừa ngất vì hít phải bào tử độc đang nằm la liệt. Nếu cô lùi quá ba bước, hàng rào sẽ vỡ.
+Bìa Đông Rừng Ngàn Năm lúc chiều tà. Khoảng đất trống rộng khoảng mười hai sải tay, mặt đất bùn ẩm ướt chằng chịt rễ cổ thụ nổi gồ ghề như những bậc thềm tự nhiên. Phía sau lưng **ELOWEN** đúng ba sải tay là hàng rào gỗ thấp của trạm y tế — nơi hơn chục dân làng ngất lịm đang nằm sát nhau. Hai bên rìa sân là những thân cổ thụ cao hơn hai mươi mét tạo thành bức tường tự nhiên.
 
-Từ trong làn sương xám đặc quánh, **MALAKOR (Thành viên số 02 của ADA Hội)** bước ra với tiếng lách cách của lớp vỏ giáp côn trùng đen bóng. Hai chiếc càng lưỡi hái dài quá đầu người rỉ xuống thứ nhựa xanh đen ăn mòn cỏ dại thành khói trắng. Dấu ấn **ADA** nổi rõ trên ngực nó.
+Từ cành cây cao mười mét, **MALAKOR (Thành viên số 02 của ADA Hội)** — thú nhân bọ ngựa dáng mảnh, mặt nạ giáp xương trắng, đôi cẳng tay biến dạng thành cặp lưỡi đao xương dài quá khuỷu — thả mình rơi thẳng xuống giữa sân bùn mà không tạo một tiếng nước bắn.
 
-**[THĂM DÒ & LEO THANG]**  
-Elowen cắm mũi *Sylva* xuống nền bùn, dựng liên tiếp bốn lớp tường dây leo đan chặt để giữ khoảng cách mười bước chân. Nhưng Malakor chính là khắc tinh của hệ Thảo: loạt đòn chém chéo liên hoàn của nó xẻ nát tường dây leo như cắt giấy ướt, nhựa độc văng tung tóe khiến dây leo mới mọc đã lập tức héo đen. Hai Mộc Vệ lao từ hai bên sườn vào bọc lót đều bị nó hất văng vào thân cây chỉ sau hai nhịp va chạm, ngất lịm trong mùi nhựa đắng ngắt.
+**[GIAI ĐOẠN 1: THĂM DÒ & PHÁ VỠ PHÒNG TUYẾN CỦA ELOWEN]**  
+Elowen không lùi, cô gõ mạnh chuôi *Sylva* xuống rễ cây dưới chân. Từ mặt bùn, sáu cột dây leo to bằng thân người xoắn chặt vào nhau trồi lên thành hình vòng cung chắn ngang sân, đầu dây nở ra những chiếc gai gỗ nhọn hoắt lao thẳng tới trói chân Malakor.
 
-Khoảng cách bị ép xuống còn hai sải tay. Malakor rũ cánh, tung ra một đám bụi bào tử cay xè bay thẳng vào mặt Elowen. Mắt cô cay xè mờ đi một thoáng, nhịp thở gắt lên vì mùi độc.
+Malakor không né. Hắn giơ năm đầu ngón tay phải đặt ngang trước mặt rồi bất ngờ kéo giãn sang hai bên như người chơi đàn. **Mười sợi Tơ Ký Sinh trong suốt mảnh như sợi tóc** căng phăng giữa không trung, phát ra tiếng *VÚT* rợn gáy.
 
-**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & ĐÁNH DẤU]**  
-Trong điểm mù của làn bụi, tiếng gió rít sắc lẹm vang lên từ bên trái. Elowen vội xoay ngang thanh *Sylva* đỡ, nhưng gót ủng da của cô trượt một vệt dài trên lớp bùn nhão.
+*PHỰT — PHỰT — PHỰT!*
+
+Sáu cột dây leo khổng lồ vừa chạm vào mạng tơ lập tức bị xẻ dọc thành từng dải mỏng rơi lả tả xuống bùn. Tệ hơn, những đầu tơ bám vào phần gốc dây leo lập tức **phồng lên rồi hút ngược dòng nhựa xanh**, khiến toàn bộ thảm cỏ trong bán kính bốn bước quanh Malakor héo quắt thành màu nâu khô chỉ trong hai giây!
+
+Hai Mộc Vệ lao từ hai thân cổ thụ bên sườn vào cắt góc mù: người bên trái bắn ba mũi tên ghìm đầu, người bên phải vung đoản kiếm bổ xuống vai Malakor. Malakor chỉ xoay gót lùi nửa bước, vung cặp tay đao xương gạt văng cả ba mũi tên (*KENG-KENG-KENG!*), đồng thời cổ tay trái giật nhẹ sợi tơ đã giăng sẵn quanh hai thân cây từ trước. Mạng tơ thít chặt bắp tay hai Mộc Vệ, cứa rách giáp da và hút cạn lực trong một nhịp thở — cả hai khuỵu gối đập vai vào gốc cây, bất tỉnh.
+
+**[GIAI ĐOẠN 2: ELOWEN PHẢN CÔNG & THẤT THỦ]**  
+Elowen hít sâu, xoay thanh *Sylva* vẽ một vòng tròn lớn trước ngực. Hàng trăm hạt phấn lục bảo từ mũi kiếm bùng ra thành một **cơn lốc hoa dày đặc hình nón**, cuốn phăng làn tơ lơ lửng và ép Malakor phải lùi ba bước vào sát thân cổ thụ bên trái. Nhân đà đó, Elowen đạp mạnh rễ cây lao lên, vung *Sylva* chém chéo xuống bả vai hắn — mũi kiếm kéo theo dải dây gai xanh sắc lẹm quấn chặt cánh tay phải Malakor!
+
+Nhưng Malakor cố tình để mình bị trói tay phải. Dưới lớp mặt nạ xương, hắn cười khẽ. Đôi chân gầy của hắn đạp mạnh vào thân cổ thụ làm điểm tựa, kéo giật ngược cả cơ thể Elowen trượt dài trên lớp bùn nhão về phía mình!
 
 *KENG!*
 
-Chiếc càng trái của Malakor đè nặng xuống lưỡi *Sylva*, ép cổ tay mảnh khảnh của Elowen gập ngược xuống sát mặt đất. Trước khi cô kịp rút chân lấy lại thăng bằng, đầu gai nhọn ở càng phải của Malakor đã chọc thẳng vào hõm vai trái cô.
+Tay đao trái của Malakor kẹp chặt lưỡi *Sylva*, ép cổ tay mảnh khảnh của Elowen gập ngược xuống sát đất. Mùi bùn ướt và nhựa cây héo xộc vào mũi; nhịp thở cô đứt quãng. Đầu ngón tay nhọn của Malakor ấn thẳng vào hõm vai trái cô.
 
 *PHẬP!*
 
-Elowen hít mạnh một hơi đứt quãng. Một luồng nhiệt lạnh buốt chạy dọc xương quai xanh — **Dấu Ấn Kiểm Soát** màu tím sẫm khắc gọn lên vai cô rồi lập tức ẩn sâu vào mạch máu. Cánh tay trái cô tê dại, thanh *Sylva* tuột khỏi tay, văng cắm xuống vũng bùn cách đó hai bước.
+Một luồng buốt lạnh kỳ dị chạy dọc xương quai xanh — **một vệt ký hiệu màu tím sẫm** thoáng hiện lên hõm vai cô rồi lập tức chìm sâu biến mất. Cánh tay trái cô tê dại, thanh *Sylva* tuột khỏi tay văng cắm xuống vũng bùn cách đó hai bước.
 
-"Đánh dấu xong." — Giọng Malakor rít qua kẽ hàm. Nó giơ cao cả hai lưỡi hái, bóng đen phủ kín gương mặt tái nhợt của Elowen đang ngã tựa vào hàng rào gỗ.
+"Xong việc." — Giọng Malakor lạnh băng. Hắn rút phăng tay phải khỏi đám dây gai đã héo đen, giơ cao cặp tay đao bổ thẳng xuống trán Elowen đang ngã tựa hàng rào gỗ.
 
-**[BƯỚC NGOẶT — KURO ĐẾN MUỘN MỘT NHỊP & MALAKOR RÚT LUI]**  
-Không có tiếng bước chân. Ngay khoảnh khắc hai lưỡi hái bổ xuống cách trán Elowen chưa đầy hai gang tay, vệt bóng đổ dài của gốc cổ thụ ngay sát hàng rào bỗng xé toạc.
+**[GIAI ĐOẠN 3: KURO CAN THIỆP — CUỘC ĐẤU TỐC ĐỘ VỚI MẠNG TƠ]**  
+Đúng khoảnh khắc cặp tay đao chỉ còn cách trán Elowen hai gang tay, bóng đổ dài của gốc cổ thụ sát hàng rào bỗng xé toạc.
 
-**KURO** (mũ trùm kéo sâu che kín nửa mặt) đã đứng chắn ngang. Anh xoay trụ trên mũi chân trái, hông vặn gọn hết biên độ, tung **một cú đá gót tạt ngang** đánh thẳng vào khớp khuỷu càng phải của Malakor.
+**KURO** (mũ trùm kéo sâu che kín nửa mặt) đã đứng chắn ngang. Anh xoay trụ trên mũi chân trái, hông vặn hết biên độ, tung **cú đá gót tạt ngang** đánh thẳng vào khớp khuỷu tay phải Malakor (*RẮC!*). Tiếng vỏ xương nứt giòn tan; Malakor bị hất trượt ngược trên nền bùn hơn ba mét.
 
-*RẮC!*
+Hắn không bỏ chạy ngay — ánh mắt sau lớp mặt nạ bỗng gắt lên vì bị thương. Malakor vung cả hai tay: **một lồng tơ hình bán cầu gồm hàng trăm sợi Tơ Ký Sinh đan chéo** lập tức chụp kín toàn bộ khoảng sân sáu sải tay quanh Kuro, siết chặt từ mọi hướng như lưới nhện khổng lồ! Từng sợi tơ rít lên chém nát cả cọc hàng rào gỗ phía sau lưng Kuro thành mùn cưa.
 
-Tiếng vỏ giáp cứng nứt toác vang giòn tan. Lực đá gọn và nặng đến mức cả thân hình cao lớn của Malakor bị hất trượt ngược trên nền bùn hơn ba mét, cày thành hai rãnh sâu. Nó khựng lại, khớp càng run lên nhè nhẹ, đôi mắt côn trùng nheo lại nhìn kẻ mặc áo choàng đen không hề lộ sát khí trước mặt.
+Kuro không rút kiếm. Anh hạ thấp trọng tâm, hai bước đạp chéo qua khoảng hở hẹp chưa đầy một gang tay giữa các sợi tơ — gót giày lướt sát sợi tơ đến mức gấu áo choàng bị xén rách một vệt dài.
 
-"Kẻ vô danh nào nữa đây..." — Malakor lùi nửa bước vào làn sương, thấy dấu ấn trên vai Elowen đã chìm hẳn. "Mục tiêu xong rồi. Ta không rảnh tốn sức."
+Thấy con mồi áp sát chỉ còn hai sải tay, Malakor đột ngột giật chéo hai cánh tay, ép toàn bộ lồng tơ khép lại thành **một nhát kéo khổng lồ** cắt ngang cổ họng Kuro!
 
-Một quả cầu bào tử nổ bung ngay chân nó, che kín tầm nhìn. Khi gió thổi tan lớp sương mù, Malakor đã **lẩn sâu vào rừng rút lui mất dạng**.
+*XOẸT!*
 
-**[HẬU QUẢ]**  
-Khu rừng im bặt, chỉ còn tiếng ho khan của dân làng sau hàng rào và tiếng thở dốc yếu ớt của Elowen. Khi cô khó nhọc mở mắt ra khỏi làn khói cay, chàng lữ khách áo choàng đen đã biến mất — chỉ còn thanh *Sylva* được nhặt lên, đặt ngay ngắn bên cạnh đầu gối cô.
+Sợi tơ cắt xuyên qua cổ chiếc áo choàng đen — nhưng không có giọt máu nào rơi xuống. Toàn bộ thân ảnh Kuro trước mắt Malakor **vỡ tan thành từng mảnh sương đen đặc quánh bay tản vào kẽ lá** (**Ảo Ảnh Màn Đêm**).
+
+Khớp hàm dưới mặt nạ xương của Malakor giật khẽ. Từ bóng râm ngay phía trên đầu hắn, Kuro rơi thẳng xuống không một tiếng động, bàn chân phải giáng cú đạp chẻ búa thẳng vào đỉnh vai trái Malakor!
+
+*RẦM!*
+
+Malakor vội giơ chéo cặp tay đao đỡ — lực đạp khủng khiếp ép hai đầu gối hắn khuỵu lún sâu xuống lớp bùn nửa gang tay, mặt đất quanh chân nứt tỏa ra như mạng nhện, cả hai cẳng tay xương rung bần bật tê dại!
+
+**[HẬU QUẢ & RÚT LUI CÓ TÍNH TOÁN]**  
+Lần đầu tiên, Malakor cảm thấy ớn lạnh trước một kẻ không hề rút kiếm. Hắn nhận ra đánh tiếp ở đây chắc chắn sẽ bỏ mạng. Nhân khoảnh khắc Kuro vừa tiếp đất, Malakor đập vỡ hai ống khói đặc quánh ngay dưới chân mình, đồng thời **bắn liền năm sợi tơ kéo mạnh về phía hàng rào nơi Elowen đang nằm** để buộc Kuro phải quay lại che chắn!
+
+Kuro lập tức xoay người gạt phăng năm sợi tơ trước mặt Elowen. Khi làn khói đen tan đi hai giây sau đó, trên cành cổ thụ cao chỉ còn sót lại vài sợi tơ đứt phất phơ — **Malakor đã mượn khói và cành cao rút lui vào rừng sâu**.
+
+Khu rừng im bặt. Elowen khó nhọc mở mắt, chỉ kịp thấy bóng lưng áo choàng đen khuất dần sau rặng cây, bỏ lại thanh *Sylva* đã được nhặt lên đặt ngay ngắn bên đầu gối cô.
 
 ---
 

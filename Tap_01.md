@@ -62,34 +62,36 @@ Anh **không hề chạm tay vào thanh kiếm sau lưng**. Chỉ xoay người,
 **[HÌNH ẢNH — MỞ ĐẦU & NEO KHÔNG GIAN]**  
 Đoạn đèo hẹp chỉ rộng chừng năm sải tay. Hai bên là vách đá núi lửa đỏ rực dựng đứng; ngay sau lưng đoàn thương nhân là chiếc xe chở quặng đã lật nghiêng chắn gần nửa lối đi, mặt đất phủ đầy sỏi vụn trơn trượt.
 
-Từ khe nứt bốc khói giữa đèo, một sinh vật cao gần ba mét đứng thẳng bằng hai chân bước ra — **VALKOR (Thành viên số 04 của ADA Hội)**. Thân nó bọc lớp đá dung nham đen kịt, trên vai trái khắc nổi ký hiệu **ADA**, đôi mắt đỏ rực ánh lên sự tỉnh táo đáng sợ. Nó không gầm rú vô nghĩa; nó chỉ liếc qua hai Thiết Vệ đang đứng chắn đầu xe rồi mở miệng bằng giọng khàn như đá nghiền:
+Từ trên mỏm đá cao, một gã **thú nhân sói** cao lớn vạm vỡ nhảy phốc xuống giữa đèo — **VALKOR (Thành viên số 04 của ADA Hội)**. Hắn khoác áo choàng rách để lộ cơ bắp chằng chịt sẹo, đôi tai sói xám giật nhẹ, hai bàn tay đeo cặp găng vuốt thép nặng trịch, trên giáp vai trái khắc nổi ký hiệu **ADA**.
 
-"Dọn đường xong rồi. Thánh Kiếm Lửa, ra đây."
+"Lũ ma thú dọn đường xong rồi. Thánh Kiếm Lửa, ra đây." — Giọng Valkor trầm khàn, nhịp tim trong lồng ngực hắn bắt đầu đập thình thịch vang rõ giữa hẻm núi.
 
-Một luồng lửa đen đặc quánh bùng ra từ hàm Valkor, ép hai Thiết Vệ trượt lùi hơn ba mét, giáp sắt nứt toác, mùi thép cháy khét lẹt xộc vào mũi. Ngay khi Valkor nhấc chân định đạp nát chiếc xe quặng, một tiếng *RẦM* giáng xuống giữa khoảng trống cách nó bốn sải tay. Tro bụi nổ tung. **KAEL** đáp đất trong tư thế hạ trọng tâm, thanh *Ignis* đặt ngang trước ngực, ánh lửa cam rực soi rõ hai vách đá hẹp.
+Chỉ bằng một cú đạp đất thuần túy không hề dùng ma pháp nguyên tố, Valkor lao thẳng vào hai Thiết Vệ — găng vuốt sắt hất văng cả hai trượt lùi hơn ba mét, giáp sắt nứt toác. Ngay khi Valkor định xé toạc chiếc xe quặng, một tiếng *RẦM* giáng xuống giữa khoảng trống cách nó bốn sải tay. **KAEL** đáp đất trong tư thế hạ trọng tâm, thanh *Ignis* đặt ngang trước ngực, ánh lửa cam rực soi rõ hai vách đá hẹp.
 
-"Quái vật biết nói? Ký hiệu ADA trên vai ngươi là cái gì?" — Kael không cười nữa, cổ tay siết chặt chuôi kiếm.
+"Thú nhân của hội ADA? Đụng vào người của ta thì đừng hòng bước ra khỏi đèo này." — Kael siết chặt chuôi kiếm.
 
-**[THĂM DÒ & LEO THANG]**  
-Valkor lao tới trước, rút ngắn bốn sải tay chỉ trong hai bước đạp lún sỏi. Loạt cào liên hoàn bằng móng đá rực lửa đen trút xuống như búa tạ. Kael đỡ trọn bốn đòn đầu — tiếng kim loại đập vào đá chói tai vang vọng khắp hẻm đèo, lực chấn truyền dọc sống kiếm khiến hai khớp cổ tay anh tê rần. Đôi bốt da của Kael trượt ngược trên sỏi vụn, gót chân chạm thẳng vào bánh xe quặng phía sau. Hết đường lùi.
+**[THĂM DÒ & LEO THANG — LỬA ĐẤU HUYẾT CUỒNG]**  
+Valkor lao tới trước, rút ngắn bốn sải tay chỉ trong hai bước đạp lún sỏi. Kael vung *Ignis* chém ra một làn nhiệt rực lửa chặn đầu — nhưng điều kỳ dị xảy ra: **Valkor không hề né!** Hắn lao xuyên qua ngọn lửa, da thịt xém đỏ nhưng gân xanh trên cổ và cánh tay hắn lập tức phồng to, hơi nóng làm **máu hắn sôi lên kích hoạt năng lực *Huyết Cuồng***!
 
-Valkor thấy Kael bị ép sát xe liền hạ thấp vai phải, tung cú húc trực diện hòng nghiền nát cả người lẫn xe.
+Tốc độ và sức mạnh của Valkor đột ngột tăng gấp đôi! Loạt đòn cào bằng găng vuốt sắt giáng xuống dồn dập như mưa búa. Kael đỡ trọn bốn đòn đầu — tiếng thép va chạm tóe lửa chói tai, lực chấn truyền dọc sống kiếm khiến hai khớp cổ tay anh tê rần. Đôi bốt da của Kael trượt ngược trên sỏi vụn, gót chân chạm thẳng vào bánh xe quặng phía sau. Hết đường lùi.
 
-**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & CÁI GIÁ PHẢI TRẢ]**  
-Kael không đỡ nữa. Anh đột ngột hạ thấp trọng tâm, mũi chân trái xoay sâu vào lớp sỏi làm trụ, vai nghiêng hẳn sang phải để luồn qua nách con quái vật. Cùng khoảnh khắc thân người Valkor sượt qua tạo luồng gió nóng rát mặt, Kael nén toàn bộ sức nóng của *Ignis* vào mũi kiếm — không khí quanh lưỡi kiếm rít lên chói gắt vì giãn nở.
+"Càng nóng... càng bị thương... máu ta càng sôi! Lửa của ngươi là thứ bổ dưỡng nhất đấy!" — Valkor cười điên dại, hạ thấp vai phải tung cú húc trực diện hòng nghiền nát cả người lẫn xe.
 
-Anh vung ngược một đường chéo từ hông trái lên vai phải.
+**[CAO TRÀO — ĐẶC TẢ BƯỚC NGOẶT & ĐÁNH DẤU]**  
+Kael không dùng lửa diện rộng đốt hắn nữa — anh hiểu đốt nhẹ chỉ khiến tên thú nhân này mạnh thêm. Anh đột ngột hạ thấp trọng tâm, mũi chân trái xoay sâu vào lớp sỏi làm trụ, vai nghiêng hẳn sang phải để luồn qua nách Valkor. Cùng khoảnh khắc thân người Valkor sượt qua mang theo mùi máu nóng nồng nặc, Kael **nén toàn bộ sức nóng của *Ignis* thành một lưỡi kiếm trắng lóa siêu tập trung** — không khí quanh lưỡi kiếm rít lên chói gắt.
+
+Anh vung ngược một đường chéo từ hông trái lên vai phải — kết liễu trong một đòn tuyệt đối không cho *Huyết Cuồng* kịp thích nghi.
 
 *XOẸT!*
 
-Lưỡi kiếm đỏ rực xé toạc lớp giáp dung nham ngay giữa lồng ngực Valkor. Tiếng đá nứt vỡ hòa lẫn tiếng gào đứt quãng. Nhưng ngay khoảnh khắc cơ thể đang trượt dài về phía trước vì quán tính, bàn tay trái đầy tro đen của Valkor vẫn kịp vung ngang một cú phản đòn cuối cùng — móng vuốt nó sượt rách lớp da cẳng tay trái của Kael.
+Lưỡi kiếm trắng lóa xẻ ngọt lồng ngực Valkor. Cơ thể gã thú nhân khựng lại vì quán tính; nhưng đúng khoảnh khắc đổ gục xuống, bàn tay trái đeo găng thép của hắn vẫn kịp vung ngang một cú phản đòn cuối cùng — đầu móng sắt sượt rách lớp da cẳng tay trái của Kael.
 
-Không đau sâu như vết chém thường, mà là một cái nhói buốt lạnh kỳ dị chạy dọc gân tay. Một **Dấu Ấn Kiểm Soát** nhỏ li ti màu tím đen vừa in hằn dưới lớp tro bụi trên cẳng tay Kael rồi lập tức chìm xuống dưới da, biến mất không dấu vết.
+Không đau sâu như vết chém thường, mà là một cái nhói buốt lạnh kỳ dị chạy dọc gân tay. Một **vệt ký hiệu màu tím đen nhỏ li ti** vừa thoáng lóe lên trên cẳng tay Kael rồi lập tức chìm xuống dưới da, biến mất không dấu vết.
 
-Valkor đổ gục xuống cách bánh xe quặng chưa đầy một gang tay, cơ thể tan rã thành đống tro xám nguội ngắt.
+Valkor đổ gục xuống cách bánh xe quặng chưa đầy một gang tay, tắt thở.
 
 **[HẬU QUẢ]**  
-Hẻm đèo đột ngột rơi vào khoảng lặng, chỉ còn tiếng thở dốc nặng nề của Kael và mùi lưu huỳnh nồng nặc. Anh cúi nhìn vết xước nhỏ đang rỉ máu trên cẳng tay, khẽ nhíu mày khi thấy nó hơi tê lạnh, rồi lấy vạt áo buộc tạm lại. Tiếng reo hò của đoàn thương nhân lúc này mới vỡ òa. Hai Thiết Vệ lồm cồm đứng dậy, báo cáo về con ma thú thứ 3 đã bị "chàng lữ khách áo choàng đen" hạ bằng một cú sút.
+Hẻm đèo đột ngột rơi vào khoảng lặng, chỉ còn tiếng thở dốc nặng nề của Kael và mùi sắt nóng. Anh cúi nhìn vết xước nhỏ đang rỉ máu trên cẳng tay, khẽ nhíu mày khi thấy nó hơi tê lạnh, rồi lấy vạt áo buộc tạm lại. Tiếng reo hò của đoàn thương nhân lúc này mới vỡ òa. Hai Thiết Vệ lồm cồm đứng dậy, báo cáo về con ma thú thứ 3 đã bị "chàng lữ khách áo choàng đen" hạ bằng một cú sút.
 
 ---
 
